@@ -1,16 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hygull.github.io/</loc><lastmod>2026-11-24</lastmod><priority>1.0</priority></url>
+  <url><loc>https://hygull.github.io/</loc><lastmod>2026-11-29</lastmod><priority>1.0</priority></url>
   <url><loc>https://hygull.github.io/archive.html</loc><lastmod>2026-11-24</lastmod><priority>0.3</priority></url>
+  <url><loc>https://hygull.github.io/learnings/AI/docs/agents-tool-use.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/AI/docs/embeddings-vector-search.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/AI/docs/llm-apis-prompting.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/AI/docs/llm-evaluation.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/AI/docs/ml-basics.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/AI/docs/rag.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/AI/docs/serving-ai-features.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Bash/docs/bash-notes.html</loc><lastmod>2026-11-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Cloud/docs/aws.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Cloud/docs/azure.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Cloud/docs/cicd-github-actions.html</loc><lastmod>2026-11-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Cloud/docs/docker.html</loc><lastmod>2026-11-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Cloud/docs/gcp.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Cloud/docs/helm.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Cloud/docs/kubernetes.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Cloud/docs/linux-networking.html</loc><lastmod>2026-11-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Cloud/docs/nginx-load-balancing.html</loc><lastmod>2026-11-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Cloud/docs/observability.html</loc><lastmod>2026-11-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Cloud/docs/security-basics.html</loc><lastmod>2026-11-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Cloud/docs/terraform.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Design/docs/design-to-code.html</loc><lastmod>2026-11-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Engineering/docs/caching-strategies.html</loc><lastmod>2026-11-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Engineering/docs/code-review-mentoring.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Engineering/docs/debugging-production.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Engineering/docs/design-docs.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Engineering/docs/git-in-depth.html</loc><lastmod>2026-11-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Engineering/docs/performance-load-testing.html</loc><lastmod>2026-11-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Engineering/docs/task-queues.html</loc><lastmod>2026-11-24</lastmod><priority>0.8</priority></url>

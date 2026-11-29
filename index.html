@@ -123,17 +123,15 @@
           <li><a href="#go"><span>Go</span><span class="count">6</span></a></li>
           <li><a href="#qa"><span>QA and Testing</span><span class="count">1</span></a></li>
           <li><a href="#redis"><span>Redis</span><span class="count">1</span></a></li>
-          <li><a href="#cloud"><span>Cloud and DevOps</span><span class="count">6</span></a></li>
-          <li><a href="#engineering"><span>Senior Skills</span><span class="count">4</span></a></li>
+          <li><a href="#cloud"><span>Cloud and DevOps</span><span class="count">12</span></a></li>
+          <li><a href="#engineering"><span>Senior Skills</span><span class="count">7</span></a></li>
+          <li><a href="#ai"><span>AI Engineering</span><span class="count">7</span></a></li>
           <li class="nav-label">Planned</li>
           <li><a href="#planned-languages"><span>Languages</span><span class="count">12</span></a></li>
           <li><a href="#planned-web"><span>Web Frontend</span><span class="count">9</span></a></li>
           <li><a href="#planned-databases"><span>Databases</span><span class="count">10</span></a></li>
           <li><a href="#planned-apis"><span>APIs and Formats</span><span class="count">10</span></a></li>
           <li><a href="#planned-packages"><span>Package Tools</span><span class="count">11</span></a></li>
-          <li><a href="#planned-cloud"><span>Cloud and DevOps</span><span class="count">6</span></a></li>
-          <li><a href="#planned-ai"><span>AI Engineering</span><span class="count">7</span></a></li>
-          <li><a href="#planned-craft"><span>Senior Skills</span><span class="count">3</span></a></li>
         </ol>
       </nav>
     </aside>
@@ -155,14 +153,12 @@
     <li><a href="#redis">Redis</a></li>
     <li><a href="#cloud">Cloud and DevOps</a></li>
     <li><a href="#engineering">Senior Skills</a></li>
+    <li><a href="#ai">AI Engineering</a></li>
     <li><a href="#planned-languages">Planned: Languages</a></li>
     <li><a href="#planned-web">Planned: Web Frontend</a></li>
     <li><a href="#planned-databases">Planned: Databases</a></li>
     <li><a href="#planned-apis">Planned: APIs and Formats</a></li>
     <li><a href="#planned-packages">Planned: Package Tools</a></li>
-    <li><a href="#planned-cloud">Planned: Cloud and DevOps</a></li>
-    <li><a href="#planned-ai">Planned: AI Engineering</a></li>
-    <li><a href="#planned-craft">Planned: Senior Skills</a></li>
   </ul>
 
   <section class="group" id="frontend">
@@ -1301,7 +1297,7 @@
   <section class="group" id="cloud">
     <p class="eyebrow">Running a service</p>
     <h2>Cloud, Containers and DevOps</h2>
-    <p>What it takes to run a service, not only write it. Short text, diagrams that do the explaining, and output from real runs.</p>
+    <p>What it takes to run a service, not only write it. Short text and diagrams that do the explaining. Topics 1 to 6 show output from real runs; the cluster and cloud-provider pages say on the page what was not run.</p>
 
     <div class="track-list">
 
@@ -1467,6 +1463,177 @@
         </div>
       </div>
 
+      <div class="track cloud">
+        <div>
+          <p class="step">Topic 7</p>
+          <h3><a href="learnings/Cloud/docs/kubernetes.html">Kubernetes</a></h3>
+          <p class="path">learnings/Cloud/docs/kubernetes.html</p>
+        </div>
+        <div>
+          <p>How a cluster keeps a bank API running: the reconcile loop, Deployments, Services, Ingress, config, probes, autoscaling, rollouts and a debugging decision diagram. Manifests are schema-validated; cluster commands were not run.</p>
+          <ul class="chips">
+            <li><a href="learnings/Cloud/docs/kubernetes.html#architecture">Control plane, nodes</a></li>
+            <li><a href="learnings/Cloud/docs/kubernetes.html#reconcile">Reconcile loop</a></li>
+            <li><a href="learnings/Cloud/docs/kubernetes.html#apply-flow">Apply flow</a></li>
+            <li><a href="learnings/Cloud/docs/kubernetes.html#deployment">Deployments</a></li>
+            <li><a href="learnings/Cloud/docs/kubernetes.html#secret">Secrets</a></li>
+            <li><a href="learnings/Cloud/docs/kubernetes.html#service-types">Service types</a></li>
+            <li><a href="learnings/Cloud/docs/kubernetes.html#ingress">Ingress</a></li>
+            <li><a href="learnings/Cloud/docs/kubernetes.html#probes">Probes</a></li>
+            <li><a href="learnings/Cloud/docs/kubernetes.html#resources">Requests, limits, OOM</a></li>
+            <li><a href="learnings/Cloud/docs/kubernetes.html#hpa">HPA</a></li>
+            <li><a href="learnings/Cloud/docs/kubernetes.html#rollout">Rollout, rollback</a></li>
+            <li><a href="learnings/Cloud/docs/kubernetes.html#statefulset">StatefulSet</a></li>
+            <li><a href="learnings/Cloud/docs/kubernetes.html#namespaces-rbac">RBAC</a></li>
+            <li><a href="learnings/Cloud/docs/kubernetes.html#debug">Debugging Pods</a></li>
+            <li><a href="learnings/Cloud/docs/kubernetes.html#kubectl">kubectl by task</a></li>
+            <li><a href="learnings/Cloud/docs/kubernetes.html#interview">Interview questions</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track cloud">
+        <div>
+          <p class="step">Topic 8</p>
+          <h3><a href="learnings/Cloud/docs/helm.html">Helm</a></h3>
+          <p class="path">learnings/Cloud/docs/helm.html</p>
+        </div>
+        <div>
+          <p>One <code>bank-api</code> chart with dev and prod values: templates, values precedence, releases and rollback, hooks, secrets, OCI registries and the usual failures, with real <code>helm lint</code> and <code>helm template</code> output.</p>
+          <ul class="chips">
+            <li><a href="learnings/Cloud/docs/helm.html#why">Why Helm</a></li>
+            <li><a href="learnings/Cloud/docs/helm.html#concepts">Chart, release, revision</a></li>
+            <li><a href="learnings/Cloud/docs/helm.html#layout">Chart layout</a></li>
+            <li><a href="learnings/Cloud/docs/helm.html#helpers">Helpers, include</a></li>
+            <li><a href="learnings/Cloud/docs/helm.html#flow">if, with, range</a></li>
+            <li><a href="learnings/Cloud/docs/helm.html#whitespace">Whitespace trap</a></li>
+            <li><a href="learnings/Cloud/docs/helm.html#precedence">Values precedence</a></li>
+            <li><a href="learnings/Cloud/docs/helm.html#checks">Lint, dry run, diff</a></li>
+            <li><a href="learnings/Cloud/docs/helm.html#rollback">History, rollback</a></li>
+            <li><a href="learnings/Cloud/docs/helm.html#storage">Release storage</a></li>
+            <li><a href="learnings/Cloud/docs/helm.html#deps">Subcharts</a></li>
+            <li><a href="learnings/Cloud/docs/helm.html#hooks">Hooks</a></li>
+            <li><a href="learnings/Cloud/docs/helm.html#kustomize">Helm vs Kustomize</a></li>
+            <li><a href="learnings/Cloud/docs/helm.html#pending">Stuck pending-upgrade</a></li>
+            <li><a href="learnings/Cloud/docs/helm.html#interview">Interview questions</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track cloud">
+        <div>
+          <p class="step">Topic 9</p>
+          <h3><a href="learnings/Cloud/docs/terraform.html">Terraform</a></h3>
+          <p class="path">learnings/Cloud/docs/terraform.html</p>
+        </div>
+        <div>
+          <p>The write, plan, apply loop, the state file behind it, and the habits that stop a rename from deleting a database, told mostly in diagrams around a small bank API on AWS. A documentation page: nothing was run.</p>
+          <ul class="chips">
+            <li><a href="learnings/Cloud/docs/terraform.html#loop">Core loop</a></li>
+            <li><a href="learnings/Cloud/docs/terraform.html#triangle">Config, state, reality</a></li>
+            <li><a href="learnings/Cloud/docs/terraform.html#providers">Version pinning</a></li>
+            <li><a href="learnings/Cloud/docs/terraform.html#graph">Dependency graph</a></li>
+            <li><a href="learnings/Cloud/docs/terraform.html#count-for-each">count vs for_each</a></li>
+            <li><a href="learnings/Cloud/docs/terraform.html#plan">Reading a plan</a></li>
+            <li><a href="learnings/Cloud/docs/terraform.html#state">State</a></li>
+            <li><a href="learnings/Cloud/docs/terraform.html#backend">Backends, locking</a></li>
+            <li><a href="learnings/Cloud/docs/terraform.html#secrets">Secrets in state</a></li>
+            <li><a href="learnings/Cloud/docs/terraform.html#drift">Drift</a></li>
+            <li><a href="learnings/Cloud/docs/terraform.html#refactor">import, moved</a></li>
+            <li><a href="learnings/Cloud/docs/terraform.html#modules">Modules</a></li>
+            <li><a href="learnings/Cloud/docs/terraform.html#environments">Environments</a></li>
+            <li><a href="learnings/Cloud/docs/terraform.html#ci">CI pipeline</a></li>
+            <li><a href="learnings/Cloud/docs/terraform.html#rename-trap">Destroy by rename</a></li>
+            <li><a href="learnings/Cloud/docs/terraform.html#interview">Interview questions</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track cloud">
+        <div>
+          <p class="step">Topic 10</p>
+          <h3><a href="learnings/Cloud/docs/aws.html">AWS</a></h3>
+          <p class="path">learnings/Cloud/docs/aws.html</p>
+        </div>
+        <div>
+          <p>The AWS services a backend engineer meets first (IAM, compute, S3, RDS, SQS and SNS, VPC, CloudWatch, cost), each with a diagram or table and its Google Cloud equivalent, ending in a reference design for a bank API on Fargate. No AWS account was used.</p>
+          <ul class="chips">
+            <li><a href="learnings/Cloud/docs/aws.html#accounts">Organizations</a></li>
+            <li><a href="learnings/Cloud/docs/aws.html#regions">Regions, AZs</a></li>
+            <li><a href="learnings/Cloud/docs/aws.html#iam-policy">IAM policy</a></li>
+            <li><a href="learnings/Cloud/docs/aws.html#iam-eval">Policy evaluation</a></li>
+            <li><a href="learnings/Cloud/docs/aws.html#iam-assume">Assume role</a></li>
+            <li><a href="learnings/Cloud/docs/aws.html#compute">Which compute</a></li>
+            <li><a href="learnings/Cloud/docs/aws.html#ecs">ECS, Fargate, ECR</a></li>
+            <li><a href="learnings/Cloud/docs/aws.html#lambda">Lambda</a></li>
+            <li><a href="learnings/Cloud/docs/aws.html#s3-presign">Presigned URLs</a></li>
+            <li><a href="learnings/Cloud/docs/aws.html#rds">RDS, Aurora</a></li>
+            <li><a href="learnings/Cloud/docs/aws.html#sqs-dlq">Visibility, DLQ</a></li>
+            <li><a href="learnings/Cloud/docs/aws.html#fanout">SNS fan-out</a></li>
+            <li><a href="learnings/Cloud/docs/aws.html#vpc">VPC</a></li>
+            <li><a href="learnings/Cloud/docs/aws.html#cost">Cost control</a></li>
+            <li><a href="learnings/Cloud/docs/aws.html#reference">Reference architecture</a></li>
+            <li><a href="learnings/Cloud/docs/aws.html#interview">Interview questions</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track cloud">
+        <div>
+          <p class="step">Topic 11</p>
+          <h3><a href="learnings/Cloud/docs/gcp.html">Google Cloud (GCP)</a></h3>
+          <p class="path">learnings/Cloud/docs/gcp.html</p>
+        </div>
+        <div>
+          <p>A map of Google Cloud for backend engineers: projects and IAM, choosing compute, storage and databases, Pub/Sub, BigQuery, networking and cost, ending with a bank API on Cloud Run, Cloud SQL and Pub/Sub. No GCP account was used.</p>
+          <ul class="chips">
+            <li><a href="learnings/Cloud/docs/gcp.html#hierarchy">Resource hierarchy</a></li>
+            <li><a href="learnings/Cloud/docs/gcp.html#iam-model">IAM model</a></li>
+            <li><a href="learnings/Cloud/docs/gcp.html#service-accounts">Service accounts</a></li>
+            <li><a href="learnings/Cloud/docs/gcp.html#workload-identity">Workload Identity</a></li>
+            <li><a href="learnings/Cloud/docs/gcp.html#which-compute">Which compute</a></li>
+            <li><a href="learnings/Cloud/docs/gcp.html#gcs">Cloud Storage</a></li>
+            <li><a href="learnings/Cloud/docs/gcp.html#signed-urls">Signed URLs</a></li>
+            <li><a href="learnings/Cloud/docs/gcp.html#cloud-sql">Cloud SQL</a></li>
+            <li><a href="learnings/Cloud/docs/gcp.html#databases">Other databases</a></li>
+            <li><a href="learnings/Cloud/docs/gcp.html#pubsub-delivery">Pub/Sub delivery</a></li>
+            <li><a href="learnings/Cloud/docs/gcp.html#bigquery">BigQuery</a></li>
+            <li><a href="learnings/Cloud/docs/gcp.html#vpc">VPC, firewall</a></li>
+            <li><a href="learnings/Cloud/docs/gcp.html#cost">Cost control</a></li>
+            <li><a href="learnings/Cloud/docs/gcp.html#architecture">Reference architecture</a></li>
+            <li><a href="learnings/Cloud/docs/gcp.html#equivalents">GCP, AWS, Azure map</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track cloud">
+        <div>
+          <p class="step">Topic 12</p>
+          <h3><a href="learnings/Cloud/docs/azure.html">Azure</a></h3>
+          <p class="path">learnings/Cloud/docs/azure.html</p>
+        </div>
+        <div>
+          <p>The Azure map for a backend engineer (hierarchy, identity, compute, storage, messaging, networking, operations) with the AWS and GCP equivalent in every table, ending in a bank API reference design. No Azure account was used.</p>
+          <ul class="chips">
+            <li><a href="learnings/Cloud/docs/azure.html#hierarchy">Tenant to resource group</a></li>
+            <li><a href="learnings/Cloud/docs/azure.html#rbac">RBAC</a></li>
+            <li><a href="learnings/Cloud/docs/azure.html#identities">Managed identities</a></li>
+            <li><a href="learnings/Cloud/docs/azure.html#compute">Which compute</a></li>
+            <li><a href="learnings/Cloud/docs/azure.html#blob">Blob tiers</a></li>
+            <li><a href="learnings/Cloud/docs/azure.html#sas">SAS tokens</a></li>
+            <li><a href="learnings/Cloud/docs/azure.html#sql">Azure SQL</a></li>
+            <li><a href="learnings/Cloud/docs/azure.html#messaging-compare">Messaging compared</a></li>
+            <li><a href="learnings/Cloud/docs/azure.html#service-bus">Service Bus</a></li>
+            <li><a href="learnings/Cloud/docs/azure.html#vnet">VNets and NSGs</a></li>
+            <li><a href="learnings/Cloud/docs/azure.html#load-balancers">Load balancers</a></li>
+            <li><a href="learnings/Cloud/docs/azure.html#monitor">Azure Monitor</a></li>
+            <li><a href="learnings/Cloud/docs/azure.html#architecture">Reference architecture</a></li>
+            <li><a href="learnings/Cloud/docs/azure.html#service-map">Service map</a></li>
+            <li><a href="learnings/Cloud/docs/azure.html#interview">Interview questions</a></li>
+          </ul>
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -1581,6 +1748,294 @@
             <li><a href="learnings/Engineering/docs/performance-load-testing.html#k6-summary">k6 summary</a></li>
             <li><a href="learnings/Engineering/docs/performance-load-testing.html#open-closed">Open vs closed</a></li>
             <li><a href="learnings/Engineering/docs/performance-load-testing.html#capacity">Capacity planning</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track craft">
+        <div>
+          <p class="step">Topic 5</p>
+          <h3><a href="learnings/Engineering/docs/debugging-production.html">Debugging Production</a></h3>
+          <p class="path">learnings/Engineering/docs/debugging-production.html</p>
+        </div>
+        <div>
+          <p>The method for a production incident: mitigate first, ask what changed, bisect in space and time, shown on a small bank API that is broken six ways and diagnosed from logs, sockets and process state, plus incident roles and post-mortems.</p>
+          <ul class="chips">
+            <li><a href="learnings/Engineering/docs/debugging-production.html#mitigate-first">Mitigate first</a></li>
+            <li><a href="learnings/Engineering/docs/debugging-production.html#what-changed">What changed?</a></li>
+            <li><a href="learnings/Engineering/docs/debugging-production.html#triage">First five minutes</a></li>
+            <li><a href="learnings/Engineering/docs/debugging-production.html#bisect-space">Which layer</a></li>
+            <li><a href="learnings/Engineering/docs/debugging-production.html#fault-deploy">Bad deploy</a></li>
+            <li><a href="learnings/Engineering/docs/debugging-production.html#fault-timeout">No timeout</a></li>
+            <li><a href="learnings/Engineering/docs/debugging-production.html#fault-fd">Descriptor leak</a></li>
+            <li><a href="learnings/Engineering/docs/debugging-production.html#fault-memory">Unbounded cache</a></li>
+            <li><a href="learnings/Engineering/docs/debugging-production.html#fault-race">Race on a balance</a></li>
+            <li><a href="learnings/Engineering/docs/debugging-production.html#fault-config">Works locally only</a></li>
+            <li><a href="learnings/Engineering/docs/debugging-production.html#stack-trace">Stack traces</a></li>
+            <li><a href="learnings/Engineering/docs/debugging-production.html#safe-commands">Safe commands</a></li>
+            <li><a href="learnings/Engineering/docs/debugging-production.html#post-mortem">Post-mortem</a></li>
+            <li><a href="learnings/Engineering/docs/debugging-production.html#first-checks">Symptom to check</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track craft">
+        <div>
+          <p class="step">Topic 6</p>
+          <h3><a href="learnings/Engineering/docs/design-docs.html">Design Docs and Technical Writing</a></h3>
+          <p class="path">learnings/Engineering/docs/design-docs.html</p>
+        </div>
+        <div>
+          <p>How to write a design doc that gets a decision made: the sections in order, a complete worked example (moving bank transfers from synchronous to queued processing), bad and better versions of the hard sections, ADRs, diagrams, review, and templates to copy.</p>
+          <ul class="chips">
+            <li><a href="learnings/Engineering/docs/design-docs.html#when">When to write one</a></li>
+            <li><a href="learnings/Engineering/docs/design-docs.html#lifecycle">Lifecycle</a></li>
+            <li><a href="learnings/Engineering/docs/design-docs.html#anatomy">Sections in order</a></li>
+            <li><a href="learnings/Engineering/docs/design-docs.html#ex-problem">Worked example</a></li>
+            <li><a href="learnings/Engineering/docs/design-docs.html#ex-alternatives">Alternatives table</a></li>
+            <li><a href="learnings/Engineering/docs/design-docs.html#hard-problem">Symptom or problem</a></li>
+            <li><a href="learnings/Engineering/docs/design-docs.html#hard-risks">Risks</a></li>
+            <li><a href="learnings/Engineering/docs/design-docs.html#hard-rollout">Rollout and rollback</a></li>
+            <li><a href="learnings/Engineering/docs/design-docs.html#adr">ADR</a></li>
+            <li><a href="learnings/Engineering/docs/design-docs.html#doc-types">Doc types</a></li>
+            <li><a href="learnings/Engineering/docs/design-docs.html#diagram-rules">Diagram rules</a></li>
+            <li><a href="learnings/Engineering/docs/design-docs.html#rules">Writing rules</a></li>
+            <li><a href="learnings/Engineering/docs/design-docs.html#readers">Three readers</a></li>
+            <li><a href="learnings/Engineering/docs/design-docs.html#template">Template</a></li>
+            <li><a href="learnings/Engineering/docs/design-docs.html#interview">Interview questions</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track craft">
+        <div>
+          <p class="step">Topic 7</p>
+          <h3><a href="learnings/Engineering/docs/code-review-mentoring.html">Code Review and Mentoring</a></h3>
+          <p class="path">learnings/Engineering/docs/code-review-mentoring.html</p>
+        </div>
+        <div>
+          <p>What to look for in a pull request and in what order, eight real diffs on the bank each hiding one planted bug with the evidence and the review comment, then how to write comments that land, run the process, mentor an engineer and raise a team.</p>
+          <ul class="chips">
+            <li><a href="learnings/Engineering/docs/code-review-mentoring.html#order">Order of attention</a></li>
+            <li><a href="learnings/Engineering/docs/code-review-mentoring.html#checklist">Checklist</a></li>
+            <li><a href="learnings/Engineering/docs/code-review-mentoring.html#r1">Boundary bug</a></li>
+            <li><a href="learnings/Engineering/docs/code-review-mentoring.html#r2">Missing transaction</a></li>
+            <li><a href="learnings/Engineering/docs/code-review-mentoring.html#r3">N+1 queries</a></li>
+            <li><a href="learnings/Engineering/docs/code-review-mentoring.html#r4">Swallowed exception</a></li>
+            <li><a href="learnings/Engineering/docs/code-review-mentoring.html#r6">Tests that cannot fail</a></li>
+            <li><a href="learnings/Engineering/docs/code-review-mentoring.html#r7">Breaking API change</a></li>
+            <li><a href="learnings/Engineering/docs/code-review-mentoring.html#r8">Secret in a log</a></li>
+            <li><a href="learnings/Engineering/docs/code-review-mentoring.html#comments">Harsh vs useful</a></li>
+            <li><a href="learnings/Engineering/docs/code-review-mentoring.html#prepare">Easy-to-review PR</a></li>
+            <li><a href="learnings/Engineering/docs/code-review-mentoring.html#imperfect">Approving imperfect code</a></li>
+            <li><a href="learnings/Engineering/docs/code-review-mentoring.html#stages">Mentee stages</a></li>
+            <li><a href="learnings/Engineering/docs/code-review-mentoring.html#interview">Interview questions</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="group" id="ai">
+    <p class="eyebrow">Building on language models</p>
+    <h2>AI Engineering</h2>
+    <p>Building features on top of language models as a backend engineer: the plumbing, the failure modes and how to measure quality. The logic around the model is run for real against a labelled stub; the model API calls themselves were not run.</p>
+
+    <div class="track-list">
+
+      <div class="track ai">
+        <div>
+          <p class="step">Topic 1</p>
+          <h3><a href="learnings/AI/docs/llm-apis-prompting.html">LLM APIs and Prompting</a></h3>
+          <p class="path">learnings/AI/docs/llm-apis-prompting.html</p>
+        </div>
+        <div>
+          <p>Calling a model from code: the request, prompts that work, structured output, streaming, cost, and the retries and checks a production client needs.</p>
+          <ul class="chips">
+            <li><a href="learnings/AI/docs/llm-apis-prompting.html#call">Stateless call</a></li>
+            <li><a href="learnings/AI/docs/llm-apis-prompting.html#tokens">Tokens, context window</a></li>
+            <li><a href="learnings/AI/docs/llm-apis-prompting.html#anatomy">Request anatomy</a></li>
+            <li><a href="learnings/AI/docs/llm-apis-prompting.html#stop-reason">Stop reason</a></li>
+            <li><a href="learnings/AI/docs/llm-apis-prompting.html#multi-turn">Multi-turn</a></li>
+            <li><a href="learnings/AI/docs/llm-apis-prompting.html#prompt-parts">Prompt parts</a></li>
+            <li><a href="learnings/AI/docs/llm-apis-prompting.html#bad-better">Bad vs better</a></li>
+            <li><a href="learnings/AI/docs/llm-apis-prompting.html#structured">Structured output</a></li>
+            <li><a href="learnings/AI/docs/llm-apis-prompting.html#repair">Repair loop</a></li>
+            <li><a href="learnings/AI/docs/llm-apis-prompting.html#streaming">Streaming</a></li>
+            <li><a href="learnings/AI/docs/llm-apis-prompting.html#cost">Cost arithmetic</a></li>
+            <li><a href="learnings/AI/docs/llm-apis-prompting.html#caching">Prompt caching</a></li>
+            <li><a href="learnings/AI/docs/llm-apis-prompting.html#errors">Errors, retries</a></li>
+            <li><a href="learnings/AI/docs/llm-apis-prompting.html#hallucination">Hallucination</a></li>
+            <li><a href="learnings/AI/docs/llm-apis-prompting.html#client">Client wrapper</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track ai">
+        <div>
+          <p class="step">Topic 2</p>
+          <h3><a href="learnings/AI/docs/embeddings-vector-search.html">Embeddings and Vector Search</a></h3>
+          <p class="path">learnings/AI/docs/embeddings-vector-search.html</p>
+        </div>
+        <div>
+          <p>Text as points, cosine vs dot vs Euclidean, BM25 vs vector vs hybrid search with RRF, chunking, IVF and HNSW, filtering, pgvector and recall@k, built with numpy on a bank's help articles.</p>
+          <ul class="chips">
+            <li><a href="learnings/AI/docs/embeddings-vector-search.html#embedding">What it is</a></li>
+            <li><a href="learnings/AI/docs/embeddings-vector-search.html#metrics">Cosine, dot, L2</a></li>
+            <li><a href="learnings/AI/docs/embeddings-vector-search.html#toy">Toy embedding</a></li>
+            <li><a href="learnings/AI/docs/embeddings-vector-search.html#bm25">BM25</a></li>
+            <li><a href="learnings/AI/docs/embeddings-vector-search.html#wins">Who wins</a></li>
+            <li><a href="learnings/AI/docs/embeddings-vector-search.html#rrf">Hybrid, RRF</a></li>
+            <li><a href="learnings/AI/docs/embeddings-vector-search.html#chunk-ways">Chunking</a></li>
+            <li><a href="learnings/AI/docs/embeddings-vector-search.html#chunk-size">Chunk size</a></li>
+            <li><a href="learnings/AI/docs/embeddings-vector-search.html#ivf">IVF</a></li>
+            <li><a href="learnings/AI/docs/embeddings-vector-search.html#hnsw">HNSW</a></li>
+            <li><a href="learnings/AI/docs/embeddings-vector-search.html#ann-timing">Recall vs latency</a></li>
+            <li><a href="learnings/AI/docs/embeddings-vector-search.html#filtering">Pre/post filter</a></li>
+            <li><a href="learnings/AI/docs/embeddings-vector-search.html#storage">Storage options</a></li>
+            <li><a href="learnings/AI/docs/embeddings-vector-search.html#pgvector">pgvector SQL</a></li>
+            <li><a href="learnings/AI/docs/embeddings-vector-search.html#recall">recall@k</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track ai">
+        <div>
+          <p class="step">Topic 3</p>
+          <h3><a href="learnings/AI/docs/rag.html">Retrieval-Augmented Generation</a></h3>
+          <p class="path">learnings/AI/docs/rag.html</p>
+        </div>
+        <div>
+          <p>RAG end to end over ten bank help articles: the ingest and query pipelines, grounded prompts with checked citations, reranking, context budget, per-user access control, freshness, failure diagnosis and recall@k.</p>
+          <ul class="chips">
+            <li><a href="learnings/AI/docs/rag.html#alternatives">Fine-tuning vs RAG</a></li>
+            <li><a href="learnings/AI/docs/rag.html#ingest">Ingest pipeline</a></li>
+            <li><a href="learnings/AI/docs/rag.html#query">Query pipeline</a></li>
+            <li><a href="learnings/AI/docs/rag.html#pipeline-code">rag.py</a></li>
+            <li><a href="learnings/AI/docs/rag.html#grounded-prompt">Grounded prompt</a></li>
+            <li><a href="learnings/AI/docs/rag.html#citation-check">Citation checking</a></li>
+            <li><a href="learnings/AI/docs/rag.html#rewrite">Query rewriting</a></li>
+            <li><a href="learnings/AI/docs/rag.html#rerank">Reranking</a></li>
+            <li><a href="learnings/AI/docs/rag.html#budget">Context budget</a></li>
+            <li><a href="learnings/AI/docs/rag.html#lost-middle">Lost in the middle</a></li>
+            <li><a href="learnings/AI/docs/rag.html#access-control">Access control</a></li>
+            <li><a href="learnings/AI/docs/rag.html#freshness">Freshness</a></li>
+            <li><a href="learnings/AI/docs/rag.html#injection">Prompt injection</a></li>
+            <li><a href="learnings/AI/docs/rag.html#failures">Failure diagnosis</a></li>
+            <li><a href="learnings/AI/docs/rag.html#metrics">Recall@k</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track ai">
+        <div>
+          <p class="step">Topic 4</p>
+          <h3><a href="learnings/AI/docs/agents-tool-use.html">Agents and Tool Use</a></h3>
+          <p class="path">learnings/AI/docs/agents-tool-use.html</p>
+        </div>
+        <div>
+          <p>The agent loop built in about 40 lines of Python for a bank support assistant, plus when not to use an agent, the Model Context Protocol, and the permissions and limits that keep an agent safe.</p>
+          <ul class="chips">
+            <li><a href="learnings/AI/docs/agents-tool-use.html#tool-call">Tool calling</a></li>
+            <li><a href="learnings/AI/docs/agents-tool-use.html#tool-def">Tool definition</a></li>
+            <li><a href="learnings/AI/docs/agents-tool-use.html#validate">Argument validation</a></li>
+            <li><a href="learnings/AI/docs/agents-tool-use.html#loop">The loop</a></li>
+            <li><a href="learnings/AI/docs/agents-tool-use.html#errors">Tool errors</a></li>
+            <li><a href="learnings/AI/docs/agents-tool-use.html#stops">Stop conditions</a></li>
+            <li><a href="learnings/AI/docs/agents-tool-use.html#need-agent">Need an agent?</a></li>
+            <li><a href="learnings/AI/docs/agents-tool-use.html#patterns">Common patterns</a></li>
+            <li><a href="learnings/AI/docs/agents-tool-use.html#memory">Context and memory</a></li>
+            <li><a href="learnings/AI/docs/agents-tool-use.html#mcp-arch">MCP architecture</a></li>
+            <li><a href="learnings/AI/docs/agents-tool-use.html#mcp-wire">MCP on the wire</a></li>
+            <li><a href="learnings/AI/docs/agents-tool-use.html#approval">Human approval</a></li>
+            <li><a href="learnings/AI/docs/agents-tool-use.html#injection">Prompt injection</a></li>
+            <li><a href="learnings/AI/docs/agents-tool-use.html#failures">Failure modes</a></li>
+            <li><a href="learnings/AI/docs/agents-tool-use.html#trace">Tracing</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track ai">
+        <div>
+          <p class="step">Topic 5</p>
+          <h3><a href="learnings/AI/docs/llm-evaluation.html">Evaluating LLM Systems</a></h3>
+          <p class="path">learnings/AI/docs/llm-evaluation.html</p>
+        </div>
+        <div>
+          <p>Test sets, six code graders, a model judge, retrieval and agent checks, a pytest gate and the statistics that say when a score difference is real, all run on a bank-assistant example.</p>
+          <ul class="chips">
+            <li><a href="learnings/AI/docs/llm-evaluation.html#loop">Eval loop</a></li>
+            <li><a href="learnings/AI/docs/llm-evaluation.html#sources">Test set sources</a></li>
+            <li><a href="learnings/AI/docs/llm-evaluation.html#size-heldout">Held-out set</a></li>
+            <li><a href="learnings/AI/docs/llm-evaluation.html#grader-types">Grader types</a></li>
+            <li><a href="learnings/AI/docs/llm-evaluation.html#schema-grader">JSON schema</a></li>
+            <li><a href="learnings/AI/docs/llm-evaluation.html#overlap-grader">Precision, recall, F1</a></li>
+            <li><a href="learnings/AI/docs/llm-evaluation.html#compare">Baseline comparison</a></li>
+            <li><a href="learnings/AI/docs/llm-evaluation.html#judge">Model as judge</a></li>
+            <li><a href="learnings/AI/docs/llm-evaluation.html#judge-calibrate">Judge calibration</a></li>
+            <li><a href="learnings/AI/docs/llm-evaluation.html#retrieval">Retrieval metrics</a></li>
+            <li><a href="learnings/AI/docs/llm-evaluation.html#agent-evals">Agent evals</a></li>
+            <li><a href="learnings/AI/docs/llm-evaluation.html#ci">CI gate</a></li>
+            <li><a href="learnings/AI/docs/llm-evaluation.html#small-n">Confidence intervals</a></li>
+            <li><a href="learnings/AI/docs/llm-evaluation.html#online">Offline vs online</a></li>
+            <li><a href="learnings/AI/docs/llm-evaluation.html#tracing">Tracing</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track ai">
+        <div>
+          <p class="step">Topic 6</p>
+          <h3><a href="learnings/AI/docs/serving-ai-features.html">Serving and Operating AI Features</a></h3>
+          <p class="path">learnings/AI/docs/serving-ai-features.html</p>
+        </div>
+        <div>
+          <p>Running a model call in production for a bank help assistant: latency and cost budgets, caches, rate limiting, fallbacks, prompt injection defences, privacy, observability and rollout.</p>
+          <ul class="chips">
+            <li><a href="learnings/AI/docs/serving-ai-features.html#different">What is different</a></li>
+            <li><a href="learnings/AI/docs/serving-ai-features.html#latency">Latency, TTFT</a></li>
+            <li><a href="learnings/AI/docs/serving-ai-features.html#cost-math">Cost per request</a></li>
+            <li><a href="learnings/AI/docs/serving-ai-features.html#cost-caps">Caps, cost tracker</a></li>
+            <li><a href="learnings/AI/docs/serving-ai-features.html#cache-layers">Cache layers</a></li>
+            <li><a href="learnings/AI/docs/serving-ai-features.html#semantic-cache">Semantic cache risk</a></li>
+            <li><a href="learnings/AI/docs/serving-ai-features.html#token-bucket">Token bucket</a></li>
+            <li><a href="learnings/AI/docs/serving-ai-features.html#backpressure">Bounded queue</a></li>
+            <li><a href="learnings/AI/docs/serving-ai-features.html#breaker">Circuit breaker</a></li>
+            <li><a href="learnings/AI/docs/serving-ai-features.html#fallback">Fallback chain</a></li>
+            <li><a href="learnings/AI/docs/serving-ai-features.html#injection">Prompt injection</a></li>
+            <li><a href="learnings/AI/docs/serving-ai-features.html#redaction">PII redaction</a></li>
+            <li><a href="learnings/AI/docs/serving-ai-features.html#observability">Observability</a></li>
+            <li><a href="learnings/AI/docs/serving-ai-features.html#rollout">Versioning, rollout</a></li>
+            <li><a href="learnings/AI/docs/serving-ai-features.html#incidents">Incidents</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track ai">
+        <div>
+          <p class="step">Topic 7</p>
+          <h3><a href="learnings/AI/docs/ml-basics.html">Machine Learning Basics</a></h3>
+          <p class="path">learnings/AI/docs/ml-basics.html</p>
+        </div>
+        <div>
+          <p>Enough machine learning to work with an ML team as a backend engineer: training, metrics, overfitting, serving and drift, all run on a synthetic risky-transfer dataset.</p>
+          <ul class="chips">
+            <li><a href="learnings/AI/docs/ml-basics.html#rules-vs-model">Rules vs model</a></li>
+            <li><a href="learnings/AI/docs/ml-basics.html#train-vs-infer">Training vs inference</a></li>
+            <li><a href="learnings/AI/docs/ml-basics.html#dataset">Features and labels</a></li>
+            <li><a href="learnings/AI/docs/ml-basics.html#leakage">Data leakage</a></li>
+            <li><a href="learnings/AI/docs/ml-basics.html#gradient-descent">Gradient descent</a></li>
+            <li><a href="learnings/AI/docs/ml-basics.html#logistic">Logistic regression</a></li>
+            <li><a href="learnings/AI/docs/ml-basics.html#overfitting">Overfitting</a></li>
+            <li><a href="learnings/AI/docs/ml-basics.html#cross-validation">Cross-validation</a></li>
+            <li><a href="learnings/AI/docs/ml-basics.html#model-families">Model families</a></li>
+            <li><a href="learnings/AI/docs/ml-basics.html#confusion-matrix">Precision, recall, AUC</a></li>
+            <li><a href="learnings/AI/docs/ml-basics.html#threshold">Threshold choice</a></li>
+            <li><a href="learnings/AI/docs/ml-basics.html#llm">Where LLMs fit</a></li>
+            <li><a href="learnings/AI/docs/ml-basics.html#serving">Batch vs online</a></li>
+            <li><a href="learnings/AI/docs/ml-basics.html#drift">Drift</a></li>
+            <li><a href="learnings/AI/docs/ml-basics.html#interview">Interview questions</a></li>
           </ul>
         </div>
       </div>
@@ -2158,195 +2613,6 @@
     </div>
   </section>
 
-  <section class="group" id="planned-cloud">
-    <p class="eyebrow">Planned, not written yet</p>
-    <h2>Cloud, Containers and DevOps</h2>
-    <p>What it takes to run a service, not only write it: packaging, deploying, scaling, watching and securing it, on a small running example.</p>
-
-    <div class="track-list">
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Kubernetes</h3>
-        </div>
-        <div>
-          <p>Pods, Deployments, Services, Ingress, ConfigMaps and Secrets, probes, requests and limits, autoscaling, rollouts and debugging with kubectl.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Helm</h3>
-        </div>
-        <div>
-          <p>Charts, values, templates and releases: packaging a service for several environments.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Google Cloud (GCP)</h3>
-        </div>
-        <div>
-          <p>Projects and IAM, Compute Engine, GKE, Cloud Run, Cloud Storage, Cloud SQL, Pub/Sub, BigQuery, VPC, logging and cost control.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>AWS</h3>
-        </div>
-        <div>
-          <p>IAM, EC2, S3, RDS, Lambda, SQS and SNS, ECS and EKS, VPC, CloudWatch, with the GCP equivalent of each.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Azure</h3>
-        </div>
-        <div>
-          <p>The same map for Azure: Entra ID, VMs, AKS, App Service, Blob Storage, Azure SQL and Service Bus.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Terraform</h3>
-        </div>
-        <div>
-          <p>Infrastructure as code: providers, state, modules, plan and apply, workspaces, and keeping state safe.</p>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <section class="group" id="planned-ai">
-    <p class="eyebrow">Planned, not written yet</p>
-    <h2>AI Engineering</h2>
-    <p>Building features on top of language models as a backend engineer: the plumbing, the failure modes and how to measure quality.</p>
-
-    <div class="track-list">
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>LLM APIs and Prompting</h3>
-        </div>
-        <div>
-          <p>Calling a model from code: messages, system prompts, structured output, streaming, token limits, cost and retries.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Embeddings and Vector Search</h3>
-        </div>
-        <div>
-          <p>What an embedding is, similarity search, chunking, and pgvector, OpenSearch k-NN or a vector database.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Retrieval-Augmented Generation</h3>
-        </div>
-        <div>
-          <p>A RAG pipeline end to end: ingest, retrieve, rerank, answer with citations, and why answers go wrong.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Agents and Tool Use</h3>
-        </div>
-        <div>
-          <p>Tool calling, the agent loop, the Model Context Protocol (MCP), multi-step tasks, and limits on what an agent may do.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Evaluating LLM Systems</h3>
-        </div>
-        <div>
-          <p>Test sets, automated graders, regression checks, tracing and measuring quality before and after a change.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Serving and Operating AI Features</h3>
-        </div>
-        <div>
-          <p>Latency and cost budgets, caching, rate limits, fallbacks, prompt injection and data privacy.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Machine Learning Basics</h3>
-        </div>
-        <div>
-          <p>Training versus inference, features, overfitting, common model types and metrics, enough to work with ML teams.</p>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <section class="group" id="planned-craft">
-    <p class="eyebrow">Planned, not written yet</p>
-    <h2>Senior Engineering Skills</h2>
-    <p>The skills that separate a senior engineer from a fast coder: operating systems in production, deciding in writing and making a team better.</p>
-
-    <div class="track-list">
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Debugging Production</h3>
-        </div>
-        <div>
-          <p>Working an incident: logs, metrics, traces, safe rollbacks, root cause analysis and a blameless write-up.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Design Docs and Technical Writing</h3>
-        </div>
-        <div>
-          <p>Proposing a change in writing: problem, options, trade-offs, decision, rollout and risks.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Code Review and Mentoring</h3>
-        </div>
-        <div>
-          <p>Reviewing for correctness and design, giving feedback that lands, and raising the level of a team.</p>
-        </div>
-      </div>
-
-    </div>
-  </section>
     </div>
   </div>
 </main>
