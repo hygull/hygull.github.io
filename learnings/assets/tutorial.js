@@ -36,6 +36,56 @@
     });
   }
 
+  /* Style switch: "India" (the default: flag colours, IBM Plex) or "Classic" (the look the site had before).
+     Classic is data-style="classic" on <html>; its fonts are fetched only when it is chosen. ?style=classic links to it. */
+  var STYLE_KEY = "learnings-style";
+  var CLASSIC_FONTS = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap";
+  var styleBtns = [];
+  function setStyle(name) {
+    if (name === "classic") {
+      root.setAttribute("data-style", "classic");
+      if (!document.getElementById("classic-fonts")) {
+        var link = document.createElement("link");
+        link.id = "classic-fonts";
+        link.rel = "stylesheet";
+        link.href = CLASSIC_FONTS;
+        link.onload = redrawDiagrams;   // boxes are sized by measuring text, so draw again once the fonts are known
+        document.head.appendChild(link);
+      }
+    } else {
+      root.removeAttribute("data-style");
+    }
+    styleBtns.forEach(function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-set-style") === name ? "true" : "false");
+    });
+  }
+  var savedStyle = readStore(STYLE_KEY);
+  var askedStyle = /[?&]style=(india|classic)\b/.exec(location.search);
+  if (askedStyle) savedStyle = askedStyle[1];
+  var tools = document.querySelector(".tools");
+  if (tools) {
+    var styleSwitch = document.createElement("div");
+    styleSwitch.className = "view-switch style-switch";
+    styleSwitch.setAttribute("role", "group");
+    styleSwitch.setAttribute("aria-label", "Theme");
+    [["india", "India"], ["classic", "Classic"]].forEach(function (pair) {
+      var b = document.createElement("button");
+      b.className = "btn";
+      b.type = "button";
+      b.setAttribute("data-set-style", pair[0]);
+      b.textContent = pair[1];
+      b.addEventListener("click", function () {
+        setStyle(pair[0]);
+        writeStore(STYLE_KEY, pair[0]);
+        redrawDiagrams();
+      });
+      styleSwitch.appendChild(b);
+      styleBtns.push(b);
+    });
+    tools.insertBefore(styleSwitch, themeBtn && themeBtn.parentNode === tools ? themeBtn : null);
+  }
+  setStyle(savedStyle === "classic" ? "classic" : "india");
+
   /* Diagrams: figure.diagram > script[type="text/x-mermaid"]. Mermaid is loaded only on pages that have one,
      takes its colours from the page's CSS variables, and is redrawn when the theme changes. */
   var MERMAID_URL = "https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.min.js";
@@ -116,6 +166,23 @@
       });
     });
   }
+  /* Mermaid sizes boxes by measuring text, so the web font must be loaded first or labels get clipped */
+  function whenFontsReady(run) {
+    var fonts = document.fonts;
+    var family = cssVar("--font-body").split(",")[0].trim();
+    var wait = fonts && fonts.load
+      ? Promise.all([fonts.load("400 14px " + family), fonts.load("600 14px " + family), fonts.ready])
+      : Promise.resolve();
+    /* never wait on fonts for more than 1.5 s: a blocked or slow font request must not leave diagrams blank */
+    var done = false;
+    var go = function () { if (!done) { done = true; run(); } };
+    /* if the timer won, the boxes were sized with the fallback font: draw once more when the real font arrives */
+    wait.then(function () { if (done) run(); else go(); }, go);
+    setTimeout(go, 1500);
+  }
+  function redrawDiagrams() {
+    if (mermaidState === "ready") whenFontsReady(renderDiagrams);
+  }
   function drawDiagrams() {
     if (!diagrams.length) return;
     if (mermaidState === "ready") { renderDiagrams(); return; }
@@ -125,17 +192,7 @@
     tag.src = MERMAID_URL;
     tag.onload = function () {
       mermaidState = "ready";
-      /* Mermaid sizes boxes by measuring text, so the web font must be loaded first or labels get clipped */
-      var fonts = document.fonts;
-      var wait = fonts && fonts.load
-        ? Promise.all([fonts.load('400 14px "Inter"'), fonts.load('600 14px "Inter"'), fonts.ready])
-        : Promise.resolve();
-      /* never wait on fonts for more than 1.5 s: a blocked or slow font request must not leave diagrams blank */
-      var done = false;
-      var go = function () { if (!done) { done = true; renderDiagrams(); } };
-      /* if the timer won, the boxes were sized with the fallback font: draw once more when the real font arrives */
-      wait.then(function () { if (done) renderDiagrams(); else go(); }, go);
-      setTimeout(go, 1500);
+      whenFontsReady(renderDiagrams);
     };
     tag.onerror = function () {
       mermaidState = "failed";

@@ -1,6 +1,110 @@
 /* Layout: sticky track bar on top, sticky chapter sidebar on the left, one reading column.
    The comparison page widens the column and shows React | Next pairs side by side. */
 :root {
+  --bg: #f3f4f8;
+  --surface: #ffffff;
+  --fg: #0a1240;
+  --muted: #4d5575;
+  --line: #d3d7e4;
+  --react: #117a07;
+  --next: #117a07;
+  --design: #117a07;
+  --python: #117a07;
+  --bash: #117a07;
+  --go: #117a07;
+  --qa: #117a07;
+  --redis: #117a07;
+  --cloud: #117a07;
+  --craft: #117a07;
+  --ai: #117a07;
+  --system: #117a07;
+  --accent: #117a07;
+  --accent-ink: #ffffff;
+  --accent-soft: #e1f3de;
+  --saffron: #ff9933;
+  --green: #138808;
+  --navy: #000080;
+  --label: #b04e00;
+  --wheel: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black'%3E%3Ccircle cx='50' cy='50' r='44' stroke-width='8'/%3E%3Cpath stroke-width='2.4' d='M50 50L91.0 50.0M50 50L89.6 60.6M50 50L85.5 70.5M50 50L79.0 79.0M50 50L70.5 85.5M50 50L60.6 89.6M50 50L50.0 91.0M50 50L39.4 89.6M50 50L29.5 85.5M50 50L21.0 79.0M50 50L14.5 70.5M50 50L10.4 60.6M50 50L9.0 50.0M50 50L10.4 39.4M50 50L14.5 29.5M50 50L21.0 21.0M50 50L29.5 14.5M50 50L39.4 10.4M50 50L50.0 9.0M50 50L60.6 10.4M50 50L70.5 14.5M50 50L79.0 21.0M50 50L85.5 29.5M50 50L89.6 39.4'/%3E%3Ccircle cx='50' cy='50' r='7' fill='black' stroke='none'/%3E%3C/svg%3E");
+  --note-bg: #eef0f6;
+  --code-bg: #0a1240;
+  --code-fg: #e3e7f7;
+  --code-line: #1f2a5c;
+  --code-muted: #8f9ac4;
+  --tok-key: #c4a7ff;
+  --tok-str: #9ad8a0;
+  --tok-fn: #7cc7ff;
+  --tok-num: #f2b880;
+  --tok-tag: #ff9aa2;
+  --tok-com: #7584a1;
+  --font-display: "IBM Plex Serif", Georgia, "Times New Roman", serif;
+  --font-body: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --bar-h: 56px;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #080d20;
+    --surface: #10172f;
+    --fg: #edeffa;
+    --muted: #a3acca;
+    --line: #2d3862;
+    --react: #63cb58;
+    --next: #63cb58;
+    --design: #63cb58;
+    --python: #63cb58;
+    --bash: #63cb58;
+    --go: #63cb58;
+    --qa: #63cb58;
+    --redis: #63cb58;
+    --cloud: #63cb58;
+    --craft: #63cb58;
+    --ai: #63cb58;
+    --system: #63cb58;
+    --note-bg: #1a2342;
+    --code-bg: #050918;
+    --code-line: #1a2342;
+    --accent: #63cb58;
+    --accent-ink: #06210a;
+    --accent-soft: #143719;
+    --navy: #6f82ee;
+    --label: #ffa64d;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #080d20;
+  --surface: #10172f;
+  --fg: #edeffa;
+  --muted: #a3acca;
+  --line: #2d3862;
+  --react: #63cb58;
+  --next: #63cb58;
+  --design: #63cb58;
+  --python: #63cb58;
+  --bash: #63cb58;
+  --go: #63cb58;
+  --qa: #63cb58;
+  --redis: #63cb58;
+  --cloud: #63cb58;
+  --craft: #63cb58;
+  --ai: #63cb58;
+  --system: #63cb58;
+  --note-bg: #1a2342;
+  --code-bg: #050918;
+  --code-line: #1a2342;
+  --accent: #63cb58;
+  --accent-ink: #06210a;
+  --accent-soft: #143719;
+  --navy: #6f82ee;
+  --label: #ffa64d;
+  color-scheme: dark;
+}
+/* Classic: the look the site had before the India theme, picked with the Theme switch in the top bar
+   (data-style="classic" on <html>, set by tutorial.js). Every token the India theme changes is set back here. */
+:root[data-style="classic"] {
   --bg: #f6f8fb;
   --surface: #ffffff;
   --fg: #151b27;
@@ -33,12 +137,9 @@
   --font-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
   --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-  --bar-h: 56px;
-  padding-top: env(safe-area-inset-top, 0px);
-  padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
+  :root[data-style="classic"]:not([data-theme="light"]) {
     --bg: #0d111a;
     --surface: #151b28;
     --fg: #e6eaf2;
@@ -62,7 +163,7 @@
     color-scheme: dark;
   }
 }
-:root[data-theme="dark"] {
+:root[data-style="classic"][data-theme="dark"] {
   --bg: #0d111a;
   --surface: #151b28;
   --fg: #e6eaf2;
@@ -85,6 +186,7 @@
   --code-line: #1f2940;
   color-scheme: dark;
 }
+:root[data-style="classic"] [data-track="hub"] { --accent: var(--fg); }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -109,7 +211,6 @@ body[data-track="craft"] { --accent: var(--craft); }
 body[data-track="ai"] { --accent: var(--ai); }
 body[data-track="system"] { --accent: var(--system); }
 body[data-track="system"] main { max-width: 900px; }
-[data-track="hub"] { --accent: var(--fg); }
 a { color: var(--accent); text-underline-offset: 3px; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 body::before {
@@ -574,3 +675,74 @@ th { font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: 
 details { margin: 14px 0; }
 details > summary { cursor: pointer; font-weight: 600; color: var(--accent); padding: 6px 0; }
 details > summary:hover { text-decoration: underline; }
+
+/* ---- India theme, the palette of the Claude Code slides: a saffron band above the page, a green band
+   below it, navy for text and code, and a navy 24-spoke wheel beside the name. Labels are saffron,
+   and every track shares the one green accent (the per-track tokens above all hold the same value). 
+   These rules apply unless Classic is chosen. ---- */
+:where(:root:not([data-style="classic"])) .topbar { border-top: 5px solid var(--saffron); }
+body { position: relative; min-height: 100vh; }
+:where(:root:not([data-style="classic"])) body { padding-bottom: 6px; }
+:where(:root:not([data-style="classic"])) body::after { content: ""; position: absolute; inset: auto 0 0; height: 6px; background: var(--green); }
+:where(:root:not([data-style="classic"])) .brand { display: inline-flex; align-items: center; gap: 8px; }
+:where(:root:not([data-style="classic"])) .brand::before {
+  content: "";
+  flex: none;
+  width: 20px;
+  height: 20px;
+  background: var(--navy);
+  -webkit-mask: var(--wheel) center / contain no-repeat;
+  mask: var(--wheel) center / contain no-repeat;
+}
+:where(:root:not([data-style="classic"])) h1,
+:where(:root:not([data-style="classic"])) h2,
+:where(:root:not([data-style="classic"])) h3,
+:where(:root:not([data-style="classic"])) .brand { font-weight: 500; }
+:where(:root:not([data-style="classic"])) .eyebrow,
+:where(:root:not([data-style="classic"])) .group > .eyebrow,
+:where(:root:not([data-style="classic"])) .chapter .kind,
+:where(:root:not([data-style="classic"])) .track .step,
+:where(:root:not([data-style="classic"])) .side-label,
+:where(:root:not([data-style="classic"])) #hub-nav .nav-label,
+:where(:root:not([data-style="classic"])) .chapter > h2::before {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--label);
+}
+:where(:root:not([data-style="classic"])) .chapter.part > h2 { border-top-color: var(--saffron); }
+:where(:root:not([data-style="classic"])) .tracks a,
+:where(:root:not([data-style="classic"])) .btn,
+:where(:root:not([data-style="classic"])) .tools input { border-radius: 999px; }
+:where(:root:not([data-style="classic"])) .tracks a[aria-current] { color: var(--accent-ink); }
+:where(:root:not([data-style="classic"])) .view-switch .btn:first-child { border-radius: 999px 0 0 999px; }
+:where(:root:not([data-style="classic"])) .view-switch .btn:last-child { border-radius: 0 999px 999px 0; }
+:where(:root:not([data-style="classic"])) .view-switch .btn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+:where(:root:not([data-style="classic"])) #hub-nav a.active { border-left-color: var(--accent); }
+:where(:root:not([data-style="classic"])) .socials a:hover { border-color: var(--accent); }
+:where(:root:not([data-style="classic"])) .hub[data-view="card"] .track { border-top: 4px solid var(--saffron); border-bottom: 4px solid var(--green); }
+:where(:root:not([data-style="classic"])) .hub[data-view="card"] .track.todo { border-top: 1px dashed var(--line); border-bottom: 1px dashed var(--line); }
+:where(:root:not([data-style="classic"])) .profile::after {
+  content: "";
+  flex: none;
+  margin-left: auto;
+  width: 112px;
+  height: 112px;
+  background: var(--navy);
+  -webkit-mask: var(--wheel) center / contain no-repeat;
+  mask: var(--wheel) center / contain no-repeat;
+}
+@media (max-width: 900px) { :where(:root:not([data-style="classic"])) .profile::after { display: none; } }
+
+/* Theme switch (India | Classic), added to the top bar by tutorial.js */
+.tools { flex-wrap: wrap; justify-content: flex-end; }
+.style-switch .btn[data-set-style="india"]::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: linear-gradient(#ff9933 0 33%, #ffffff 33% 66%, #138808 66%);
+  vertical-align: -1px;
+}
