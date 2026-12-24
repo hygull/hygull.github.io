@@ -334,6 +334,50 @@
     src.parentNode.replaceChild(fig, src);
   });
 
+  /* Motion (styles are under "Motion" in tutorial.css).
+     1. A thin line under the top bar shows how far down the page the reader is. */
+  var topbar = document.querySelector(".topbar");
+  if (topbar) {
+    var readBar = document.createElement("div");
+    readBar.className = "read-progress";
+    readBar.setAttribute("aria-hidden", "true");
+    topbar.appendChild(readBar);
+    var readTicking = false;
+    var syncRead = function () {
+      readTicking = false;
+      var max = root.scrollHeight - window.innerHeight;
+      var done = max > 0 ? Math.min(1, Math.max(0, (window.pageYOffset || root.scrollTop) / max)) : 0;
+      readBar.style.setProperty("--read", done.toFixed(4));
+    };
+    var askRead = function () {
+      if (!readTicking) { readTicking = true; (window.requestAnimationFrame || setTimeout)(syncRead); }
+    };
+    window.addEventListener("scroll", askRead, { passive: true });
+    window.addEventListener("resize", askRead);
+    syncRead();
+  }
+
+  /* 2. Tutorial cards and chapters rise into place as they scroll into view. Only elements still below the screen
+        are hidden first, so nothing the reader can already see disappears; skipped for reduced motion. */
+  var calm = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  if (!calm && "IntersectionObserver" in window) {
+    var arrivals = new IntersectionObserver(function (entries) {
+      var order = 0;
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.style.animationDelay = Math.min(order, 6) * 60 + "ms";   // a row of cards arrives one after another
+        order += 1;
+        entry.target.classList.add("in");
+        arrivals.unobserve(entry.target);
+      });
+    }, { rootMargin: "0px 0px -5% 0px" });
+    Array.prototype.forEach.call(document.querySelectorAll(".track, .chapter"), function (el) {
+      if (el.getBoundingClientRect().top <= window.innerHeight) return;
+      el.classList.add("reveal");
+      arrivals.observe(el);
+    });
+  }
+
   /* Chapters: sidebar, prev/next, scroll spy, search */
   var chapters = Array.prototype.slice.call(document.querySelectorAll(".chapter"));
   var toc = document.getElementById("toc");
