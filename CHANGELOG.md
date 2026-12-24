@@ -1,7 +1,8 @@
 # Changelog
 
-What changed on [hygull.github.io](https://hygull.github.io/), newest first. It starts on 17 November 2026, when
-the site became the Learnings hub; older history is in `git log`.
+What changed on [hygull.github.io](https://hygull.github.io/), newest first, from the first commit in February
+2017. Entries from November 2026 on are per day; the earlier years are summarised from the commit history, and
+the pages they mention now live under [Archive](https://hygull.github.io/archive.html).
 
 ## 24 December 2026
 
@@ -18,12 +19,26 @@ the site became the Learnings hub; older history is in `git log`.
   earlier look stays available as "Classic" in the top bar.
 - **Page motion:** headers rise in, sections appear as they scroll into view, the profile wheel turns, and a
   line under the top bar shows reading progress.
+- **Thirty-four planned tutorials written** (the first six batches of the roadmap), each with examples that were
+  run before publishing:
+  - Web Frontend (complete, 9 pages): JavaScript, HTML5, CSS, Sass, Tailwind CSS, Bootstrap, Vue, Svelte, Angular.
+  - APIs and Formats (complete, 10 pages): JSON, YAML, XML, cURL and HTTPie, Postman, OpenAPI and Swagger,
+    GraphQL, gRPC and Protocol Buffers, WebSockets, SOAP.
+  - Languages: Node.js, TypeScript, C, C++, Ruby.
+  - Databases: SQL (with 10 exercises), SQLite.
+  - Package Tools: npm, Yarn, pnpm, pip, pip-tools, pipx, uv, Poetry.
+
+  The five planned groups are now real groups that list written and planned pages together.
 - **Claude group** with the Claude Code quick slides (320 slides).
 - Green background for the selected item in the path and chapter sidebars (India theme).
+- A ripple on the profile links: a soft green fill spreads from where the pointer enters, with one ring running
+  ahead of it.
 
 ### Changed
 
 - The India theme's page background is white in light mode (it was light grey).
+- Code blocks are highlighted in more languages (SQL, YAML, XML and others), which also colours the YAML blocks
+  on the Cloud pages.
 - The top bar is drawn by the site script from one list of groups and links; pages no longer repeat it by hand.
 - Kubernetes and Helm pages re-run against a real single-node cluster, with command tables for `kubectl`.
 - The four old root pages (`gallery`, `index2`, `index_mp3`, `index_backup`) moved into `archive/`. Their old
@@ -81,3 +96,61 @@ the site became the Learnings hub; older history is in `git log`.
 - Bash notes.
 - A List / Grid / Cards view switch and a profile header on the landing page.
 - Version numbers on the shared script and stylesheet addresses, so browsers pick up changes.
+
+## 2020
+
+### Added
+
+- Lyrics page: new lyrics with recorded voice clips (`.ogg`), five more clips and tooltips on the clips
+  (September).
+- A script that walks the image folders and lists their paths, to add gallery images quickly (April).
+
+### Changed
+
+- Profile details and the home page (May, October).
+
+## 2019
+
+### Added
+
+- Python example pages for exception handling and list comprehensions, and click-to-enlarge modal images on the
+  home page (October).
+- A contact form, a payment link and matching social-style buttons, with fixes for small screens (August to
+  September).
+- A Bootstrap 4 home page with fixed top navigation, image tiles, icons, shadows and a footer (July).
+- Login and register demo pages: tooltips, an alert on login, a modal, icons and a phone-number field that
+  strips non-digits (July).
+- First React pages (`hello` and `react1`, with Babel in the browser) and an animated loader example (June).
+- A simple Chart.js example (January).
+
+## 2018
+
+### Added
+
+- A table you can drag, drop and resize (December).
+- pandas notes in the README: `apply()`, `query()`, `at()`, sorting, and counting consecutive negative numbers in
+  DataFrame columns (November to December).
+- Charting library trials: NVD3 with D3 v5, ECharts, FusionCharts and Dygraphs (August).
+- MathJax examples, including ASCII math and a LaTeX equation editor that updates as you type (August).
+- A page for pasting several kinds of code and combining them into one document (August).
+- Daily Python task pages: regular expressions, list comprehensions, lambda expressions, file handling,
+  operator overloading, try / except / finally / else, and pandas DataFrame and Series answers (July to August).
+- Code highlighting, Bootstrap 3.3.7 and a folder structure for the code pages (July).
+- A jQuery web-request example (May) and a trial of a third-party one-page template (March).
+
+### Changed
+
+- The site went back to the previous design after the template trial (July).
+- Links moved from `http` to `https` (August).
+
+## 2017
+
+### Added
+
+- Pages that fetch a REST API and render the JSON: posts, products and a charts page (May to June).
+- JavaScript pages: print numbers from 1 to N, a prime-number checker and animations (April).
+- Python lessons on for loops and functions, and a restructure of the files (March).
+- The first site, "Pythofrank" (February): a home page with a live clock, an about page, an examples page, and
+  Python lessons on numbers, strings, tuples and lists, data types, `map()`, if-else, classes and exception
+  handling, with a code prettifier, colour schemes for code and output, tooltips and responsive tables.
+- Initial commit on 3 February 2017.

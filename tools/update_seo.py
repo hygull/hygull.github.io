@@ -40,6 +40,11 @@ HOME_DESC = ("Rishikesh Agrawani (hygull), backend engineer with {years}+ years 
 ARCHIVE_DESC = ("Older work by Rishikesh Agrawani: the Pythofrank Python tutorial site from 2017, JavaScript demos, "
                 "an image gallery, lyrics and experiments.")
 FOLDER_GROUP = {
+    "Packages": ("Package and Environment Tools", "packages"),
+    "Web": ("Web Frontend", "web"),
+    "Languages": ("Backend and Systems Languages", "languages"),
+    "Databases": ("Databases and Data Stores", "databases"),
+    "APIs": ("APIs, Formats and Tools", "apis"),
     "React": ("React to Next", "frontend"), "Next": ("React to Next", "frontend"),
     "Next_React": ("React to Next", "frontend"), "Design": ("React to Next", "frontend"),
     "SystemDesign": ("System Design", "system-design"), "Bash": ("Bash", "bash"), "Go": ("Go", "go"), "QA": ("QA and Test Automation", "qa"), "Redis": ("Redis", "redis"), "Cloud": ("Cloud and DevOps", "cloud"), "Engineering": ("Senior Engineering Skills", "engineering"), "AI": ("AI Engineering", "ai"), "Claude": ("Claude", "claude"),

@@ -3,8 +3,11 @@
 
   var root = document.documentElement;
   var THEME_KEY = "learnings-theme";
-  var LANGS = { py: "python", tsx: "typescript", ts: "typescript", js: "javascript", bash: "bash", go: "go", css: "css", json: "json", html: "xml", text: null };
-  var LABELS = { bash: "Terminal", text: "Files", py: "Python", go: "Go" };
+  var LANGS = { py: "python", tsx: "typescript", ts: "typescript", js: "javascript", bash: "bash", go: "go", css: "css", json: "json", html: "xml", sql: "sql", text: null,
+    /* further languages in the highlight.js common build, for the planned tutorials */
+    yaml: "yaml", xml: "xml", scss: "scss", graphql: "graphql", toml: "ini", ini: "ini", diff: "diff", makefile: "makefile",
+    c: "c", cpp: "cpp", java: "java", rb: "ruby", php: "php", kotlin: "kotlin", cs: "csharp", rust: "rust", r: "r" };
+  var LABELS = { bash: "Terminal", text: "Files", py: "Python", go: "Go", sql: "SQL", js: "JavaScript", ts: "TypeScript", cpp: "C++", cs: "C#", rb: "Ruby", java: "Java", rust: "Rust", kotlin: "Kotlin", graphql: "GraphQL" };
 
   function readStore(key) {
     try { return localStorage.getItem(key); } catch (e) { return null; }
@@ -40,7 +43,12 @@
     redis: { links: [["redis", "Redis", "index.html#redis"]] },
     cloud: { links: [["cloud", "Cloud and DevOps", "index.html#cloud"]] },
     engineering: { links: [["engineering", "Senior Skills", "index.html#engineering"]] },
-    ai: { links: [["ai", "AI Engineering", "index.html#ai"]] }
+    ai: { links: [["ai", "AI Engineering", "index.html#ai"]] },
+    apis: { links: [["apis", "APIs and Formats", "index.html#apis"]] },
+    databases: { links: [["databases", "Databases", "index.html#databases"]] },
+    languages: { links: [["languages", "Languages", "index.html#languages"]] },
+    web: { links: [["web", "Web Frontend", "index.html#web"]] },
+    packages: { links: [["packages", "Package Tools", "index.html#packages"]] }
   };
   /* true when the reader's device asks for reduced motion: no reveals and no seasons then */
   var calm = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
@@ -454,6 +462,17 @@
       if (el.getBoundingClientRect().top <= window.innerHeight) return;
       el.classList.add("reveal");
       arrivals.observe(el);
+    });
+  }
+
+  /* Ripple on the profile links: tell the CSS where the pointer came in, so the ripple starts there. */
+  if (!calm) {
+    document.addEventListener("pointerover", function (event) {
+      var link = event.target.closest ? event.target.closest(".socials a") : null;
+      if (!link || (event.relatedTarget && link.contains(event.relatedTarget))) return;
+      var box = link.getBoundingClientRect();
+      link.style.setProperty("--rx", (event.clientX - box.left).toFixed(1) + "px");
+      link.style.setProperty("--ry", (event.clientY - box.top).toFixed(1) + "px");
     });
   }
 
