@@ -21,6 +21,7 @@
   --accent: #117a07;
   --accent-ink: #ffffff;
   --accent-soft: #e1f3de;
+  --page: #ffffff;
   --saffron: #ff9933;
   --green: #138808;
   --navy: #000080;
@@ -46,6 +47,7 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
+    --page: var(--bg);
     --bg: #080d20;
     --surface: #10172f;
     --fg: #edeffa;
@@ -75,6 +77,7 @@
   }
 }
 :root[data-theme="dark"] {
+  --page: var(--bg);
   --bg: #080d20;
   --surface: #10172f;
   --fg: #edeffa;
@@ -105,6 +108,7 @@
 /* Classic: the look the site had before the India theme, picked with the Theme switch in the top bar
    (data-style="classic" on <html>, set by tutorial.js). Every token the India theme changes is set back here. */
 :root[data-style="classic"] {
+  --page: var(--bg);
   --bg: #f6f8fb;
   --surface: #ffffff;
   --fg: #151b27;
@@ -193,7 +197,7 @@ html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body {
   margin: 0;
-  background: var(--bg);
+  background: var(--page, var(--bg));
   color: var(--fg);
   font-family: var(--font-body);
   font-size: 16px;
@@ -815,3 +819,56 @@ body { position: relative; min-height: 100vh; }
   .reveal { opacity: 1 !important; animation: none !important; }
   .read-progress { display: none; }
 }
+
+/* ---- Seasons: the moving background drawn by seasons.js (petals, motes, rain, leaves, mist, snow by the Indian
+   calendar). The canvas sits behind everything, so it shows only where the page is empty; the dropdown in the top
+   bar names the season and lets the reader pick another or turn it off. ---- */
+.season-sky {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+.season-pick {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 130px;                     /* fixed, so the bar does not shift when the name changes */
+  flex: none;
+}
+.season-pick::after {               /* the down arrow */
+  content: "";
+  width: 7px;
+  height: 7px;
+  margin-top: -4px;
+  border-right: 1.6px solid var(--muted);
+  border-bottom: 1.6px solid var(--muted);
+  transform: rotate(45deg);
+  flex: none;
+}
+.season-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.season-select {                    /* the real control: invisible, covering the whole pill */
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+  font: inherit;
+}
+.season-select:disabled { cursor: default; }
+.season-pick:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* a bar with chapter search and many links (the six frontend pages) is full: on a laptop-width window tighten
+   it, so the season pill does not push the tools onto a second row */
+@media (min-width: 861px) and (max-width: 1399px) {
+  .topbar-in:has(#q) .tools input { width: 136px; }
+  .topbar-in:has(#q) .tracks { gap: 2px; }
+  .topbar-in:has(#q) .tracks a { padding-inline: 8px; }
+  .topbar-in:has(#q) { column-gap: 14px; }
+}
+@media print { .season-sky { display: none; } }
