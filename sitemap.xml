@@ -9,6 +9,16 @@
   <url><loc>https://hygull.github.io/learnings/AI/docs/ml-basics.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/AI/docs/rag.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/AI/docs/serving-ai-features.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/APIs/docs/curl-httpie.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/APIs/docs/graphql.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/APIs/docs/grpc.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/APIs/docs/json.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/APIs/docs/openapi.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/APIs/docs/postman.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/APIs/docs/soap.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/APIs/docs/websockets.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/APIs/docs/xml.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/APIs/docs/yaml.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Bash/docs/bash-notes.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Claude/docs/claude-code-quick-slides.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Cloud/docs/aws.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
@@ -23,6 +33,8 @@
   <url><loc>https://hygull.github.io/learnings/Cloud/docs/observability.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Cloud/docs/security-basics.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Cloud/docs/terraform.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Databases/docs/sql.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Databases/docs/sqlite.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Design/docs/design-to-code.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Engineering/docs/caching-strategies.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Engineering/docs/code-review-mentoring.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
@@ -37,9 +49,22 @@
   <url><loc>https://hygull.github.io/learnings/Go/docs/go-setup.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Go/docs/go-stdlib.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Go/docs/go-types.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Languages/docs/c.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Languages/docs/cpp.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Languages/docs/nodejs.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Languages/docs/ruby.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Languages/docs/typescript.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Next/docs/next-practice.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Next/docs/next-tutorial.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Next_React/docs/react-vs-next.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Packages/docs/npm.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Packages/docs/pip-tools.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Packages/docs/pip.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Packages/docs/pipx.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Packages/docs/pnpm.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Packages/docs/poetry.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Packages/docs/uv.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Packages/docs/yarn.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Python/docs/design-patterns.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Python/docs/design-principles.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Python/docs/python-asyncio.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
@@ -78,4 +103,13 @@
   <url><loc>https://hygull.github.io/learnings/SystemDesign/docs/sd-lld-cases.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/SystemDesign/docs/sd-lld.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/SystemDesign/docs/sd-reliability.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Web/docs/angular.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Web/docs/bootstrap.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Web/docs/css.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Web/docs/html5.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Web/docs/javascript.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Web/docs/sass.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Web/docs/svelte.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Web/docs/tailwind.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Web/docs/vue.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
 </urlset>

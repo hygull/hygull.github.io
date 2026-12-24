@@ -64,7 +64,7 @@
 </script>
 <!-- seo:end -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600&display=swap">
-<link rel="stylesheet" href="learnings/assets/tutorial.css?v=21">
+<link rel="stylesheet" href="learnings/assets/tutorial.css?v=22">
 </head>
 <body data-track="hub">
 
@@ -111,12 +111,11 @@
           <li><a href="#engineering"><span>Senior Skills</span><span class="count">7</span></a></li>
           <li><a href="#ai"><span>AI Engineering</span><span class="count">7</span></a></li>
           <li><a href="#claude"><span>Claude</span><span class="count">1</span></a></li>
-          <li class="nav-label">Planned</li>
-          <li><a href="#planned-languages"><span>Languages</span><span class="count">12</span></a></li>
-          <li><a href="#planned-web"><span>Web Frontend</span><span class="count">9</span></a></li>
-          <li><a href="#planned-databases"><span>Databases</span><span class="count">10</span></a></li>
-          <li><a href="#planned-apis"><span>APIs and Formats</span><span class="count">10</span></a></li>
-          <li><a href="#planned-packages"><span>Package Tools</span><span class="count">11</span></a></li>
+          <li><a href="#languages"><span>Languages</span><span class="count">5</span></a></li>
+          <li><a href="#web"><span>Web Frontend</span><span class="count">9</span></a></li>
+          <li><a href="#databases"><span>Databases</span><span class="count">2</span></a></li>
+          <li><a href="#apis"><span>APIs and Formats</span><span class="count">10</span></a></li>
+          <li><a href="#packages"><span>Package Tools</span><span class="count">8</span></a></li>
         </ol>
       </nav>
     </aside>
@@ -140,11 +139,11 @@
     <li><a href="#engineering">Senior Skills</a></li>
     <li><a href="#ai">AI Engineering</a></li>
     <li><a href="#claude">Claude</a></li>
-    <li><a href="#planned-languages">Planned: Languages</a></li>
-    <li><a href="#planned-web">Planned: Web Frontend</a></li>
-    <li><a href="#planned-databases">Planned: Databases</a></li>
-    <li><a href="#planned-apis">Planned: APIs and Formats</a></li>
-    <li><a href="#planned-packages">Planned: Package Tools</a></li>
+    <li><a href="#languages">Languages</a></li>
+    <li><a href="#web">Web Frontend</a></li>
+    <li><a href="#databases">Databases</a></li>
+    <li><a href="#apis">APIs and Formats</a></li>
+    <li><a href="#packages">Package Tools</a></li>
   </ul>
 
   <section class="group" id="frontend">
@@ -2059,12 +2058,112 @@
     </div>
   </section>
 
-  <section class="group" id="planned-languages">
-    <p class="eyebrow">Planned, not written yet</p>
+  <section class="group" id="languages">
+    <p class="eyebrow">5 written, 6 planned</p>
     <h2>Backend and Systems Languages</h2>
     <p>Languages I have worked with or want to learn properly, each to get the same treatment as Python: short chapters with code that was run before it was published.</p>
 
     <div class="track-list">
+
+      <div class="track lang">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Languages/docs/nodejs.html">Node.js: The Event Loop, Streams and an HTTP API</a></h3>
+          <p class="path">learnings/Languages/docs/nodejs.html</p>
+        </div>
+        <div>
+          <p>Event loop phases, CommonJS and ES modules, async patterns, streams and backpressure, worker threads, and a bank API on node:http and Fastify with tests.</p>
+          <ul class="chips">
+            <li><a href="learnings/Languages/docs/nodejs.html#loop-phases">Event loop phases</a></li>
+            <li><a href="learnings/Languages/docs/nodejs.html#cjs-esm">CommonJS vs ESM</a></li>
+            <li><a href="learnings/Languages/docs/nodejs.html#limit">Limiting concurrency</a></li>
+            <li><a href="learnings/Languages/docs/nodejs.html#backpressure">Backpressure</a></li>
+            <li><a href="learnings/Languages/docs/nodejs.html#workers">Worker threads</a></li>
+            <li><a href="learnings/Languages/docs/nodejs.html#fastify">Fastify API</a></li>
+            <li><a href="learnings/Languages/docs/nodejs.html#shutdown">Graceful shutdown</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track lang">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Languages/docs/typescript.html">TypeScript: Types, Generics, Narrowing and a Typed Node.js Service</a></h3>
+          <p class="path">learnings/Languages/docs/typescript.html</p>
+        </div>
+        <div>
+          <p>Types, interfaces, unions and narrowing, generics and utility types, run-time validation, then a typed Node.js service with tests.</p>
+          <ul class="chips">
+            <li><a href="learnings/Languages/docs/typescript.html#from-python">From Python hints</a></li>
+            <li><a href="learnings/Languages/docs/typescript.html#tsconfig">tsconfig and strict</a></li>
+            <li><a href="learnings/Languages/docs/typescript.html#unions">Narrowing</a></li>
+            <li><a href="learnings/Languages/docs/typescript.html#generics">Generics</a></li>
+            <li><a href="learnings/Languages/docs/typescript.html#utility">Utility types</a></li>
+            <li><a href="learnings/Languages/docs/typescript.html#erased">Run-time boundary</a></li>
+            <li><a href="learnings/Languages/docs/typescript.html#domain">Typed service</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track lang">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Languages/docs/c.html">C: Pointers, Memory and What the Machine Actually Does</a></h3>
+          <p class="path">learnings/Languages/docs/c.html</p>
+        </div>
+        <div>
+          <p>How C source becomes an executable, how pointers, arrays, strings and structs sit in memory, who frees the heap, and how the classic bugs get caught.</p>
+          <ul class="chips">
+            <li><a href="learnings/Languages/docs/c.html#toolchain">Build steps</a></li>
+            <li><a href="learnings/Languages/docs/c.html#layout">Memory map</a></li>
+            <li><a href="learnings/Languages/docs/c.html#pointers">Pointers</a></li>
+            <li><a href="learnings/Languages/docs/c.html#padding">Padding</a></li>
+            <li><a href="learnings/Languages/docs/c.html#malloc">malloc and free</a></li>
+            <li><a href="learnings/Languages/docs/c.html#ub">Undefined behaviour</a></li>
+            <li><a href="learnings/Languages/docs/c.html#python-hides">Python compared</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track lang">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Languages/docs/cpp.html">C++: RAII, Templates, the STL and Move Semantics</a></h3>
+          <p class="path">learnings/Languages/docs/cpp.html</p>
+        </div>
+        <div>
+          <p>Modern C++20: references, RAII, copy and move counted for real, smart pointers, containers and algorithms, templates and concepts.</p>
+          <ul class="chips">
+            <li><a href="learnings/Languages/docs/cpp.html#raii">RAII</a></li>
+            <li><a href="learnings/Languages/docs/cpp.html#copy-move">Copy and move</a></li>
+            <li><a href="learnings/Languages/docs/cpp.html#unique-ptr">Smart pointers</a></li>
+            <li><a href="learnings/Languages/docs/cpp.html#string-vector">vector growth</a></li>
+            <li><a href="learnings/Languages/docs/cpp.html#containers">Containers</a></li>
+            <li><a href="learnings/Languages/docs/cpp.html#templates">Templates</a></li>
+            <li><a href="learnings/Languages/docs/cpp.html#dos-donts">Dos and don'ts</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track lang">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Languages/docs/ruby.html">Ruby: Objects, Blocks, Modules and Reading a Rails Codebase</a></h3>
+          <p class="path">learnings/Languages/docs/ruby.html</p>
+        </div>
+        <div>
+          <p>Ruby for a Python developer: objects, symbols, blocks, modules and mixins, tests and gems, and how to find your way in a Rails project.</p>
+          <ul class="chips">
+            <li><a href="learnings/Languages/docs/ruby.html#objects">Everything is an object</a></li>
+            <li><a href="learnings/Languages/docs/ruby.html#symbols">Symbols</a></li>
+            <li><a href="learnings/Languages/docs/ruby.html#blocks">Blocks and yield</a></li>
+            <li><a href="learnings/Languages/docs/ruby.html#procs">Procs and lambdas</a></li>
+            <li><a href="learnings/Languages/docs/ruby.html#modules">Mixins</a></li>
+            <li><a href="learnings/Languages/docs/ruby.html#rails">Reading Rails</a></li>
+            <li><a href="learnings/Languages/docs/ruby.html#cheat">Python to Ruby</a></li>
+          </ul>
+        </div>
+      </div>
 
       <div class="track todo">
         <div>
@@ -2079,50 +2178,10 @@
       <div class="track todo">
         <div>
           <p class="step"><span class="badge">To do</span></p>
-          <h3>TypeScript</h3>
-        </div>
-        <div>
-          <p>Types, interfaces, generics, narrowing and utility types, then a typed Node.js service.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Node.js</h3>
-        </div>
-        <div>
-          <p>The event loop, modules, async patterns, streams, and building an API with Express or Fastify.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
           <h3>C#</h3>
         </div>
         <div>
           <p>Classes, LINQ, async and await, dependency injection and a small ASP.NET Core API.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>C</h3>
-        </div>
-        <div>
-          <p>Pointers, memory, structs, the build toolchain, and what the machine actually does.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>C++</h3>
-        </div>
-        <div>
-          <p>RAII, references, templates, the STL, smart pointers and move semantics.</p>
         </div>
       </div>
 
@@ -2159,16 +2218,6 @@
       <div class="track todo">
         <div>
           <p class="step"><span class="badge">To do</span></p>
-          <h3>Ruby</h3>
-        </div>
-        <div>
-          <p>Blocks, modules, metaprogramming at a sensible depth, and the ideas behind Rails.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
           <h3>R</h3>
         </div>
         <div>
@@ -2176,125 +2225,245 @@
         </div>
       </div>
 
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>SQL</h3>
-        </div>
-        <div>
-          <p>Joins, grouping, window functions, indexes and reading a query plan, with exercises.</p>
-        </div>
-      </div>
-
     </div>
   </section>
 
-  <section class="group" id="planned-web">
-    <p class="eyebrow">Planned, not written yet</p>
+  <section class="group" id="web">
+    <p class="eyebrow">9 tutorials</p>
     <h2>Web Frontend</h2>
     <p>The foundations under React and Next.js, plus the other frameworks worth knowing. Same format: a concept in a few lines, then working code.</p>
 
     <div class="track-list">
 
-      <div class="track todo">
+      <div class="track web">
         <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>HTML5</h3>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Web/docs/javascript.html">JavaScript: Values, Functions, Async and the DOM</a></h3>
+          <p class="path">learnings/Web/docs/javascript.html</p>
         </div>
         <div>
-          <p>Semantic elements, forms and validation, media, accessibility basics and the document outline.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>CSS</h3>
-        </div>
-        <div>
-          <p>The box model, selectors and specificity, flexbox, grid, custom properties and responsive layout.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>JavaScript</h3>
-        </div>
-        <div>
-          <p>Values and types, functions and closures, promises and async, modules, and the DOM.</p>
+          <p>Values and coercion traps, closures and this, arrays and objects, the event loop, promises and async/await, ES modules, and the DOM with fetch. Run on Node 20 and in headless Chrome.</p>
+          <ul class="chips">
+            <li><a href="learnings/Web/docs/javascript.html#from-python">From Python</a></li>
+            <li><a href="learnings/Web/docs/javascript.html#coercion">Coercion traps</a></li>
+            <li><a href="learnings/Web/docs/javascript.html#closures">Closures</a></li>
+            <li><a href="learnings/Web/docs/javascript.html#this">this</a></li>
+            <li><a href="learnings/Web/docs/javascript.html#event-loop">Event loop</a></li>
+            <li><a href="learnings/Web/docs/javascript.html#async-await">async / await</a></li>
+            <li><a href="learnings/Web/docs/javascript.html#dom-select">The DOM</a></li>
+          </ul>
         </div>
       </div>
 
-      <div class="track todo">
+      <div class="track web">
         <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Bootstrap</h3>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Web/docs/html5.html">HTML5: Semantic Markup, Forms and Accessibility</a></h3>
+          <p class="path">learnings/Web/docs/html5.html</p>
         </div>
         <div>
-          <p>The grid, components, utilities and theming, and when a framework helps or gets in the way.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Tailwind CSS</h3>
-        </div>
-        <div>
-          <p>Utility-first styling, the config, responsive and state variants, and extracting components.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Sass</h3>
-        </div>
-        <div>
-          <p>Variables, nesting, mixins and partials, and what plain CSS now does without it.</p>
+          <p>Document skeleton, landmarks, tables, images and media, forms with built-in validation, dialog and details, and accessibility basics. Every result was read back from headless Chrome.</p>
+          <ul class="chips">
+            <li><a href="learnings/Web/docs/html5.html#skeleton">Skeleton</a></li>
+            <li><a href="learnings/Web/docs/html5.html#landmarks">Landmarks</a></li>
+            <li><a href="learnings/Web/docs/html5.html#images">Images</a></li>
+            <li><a href="learnings/Web/docs/html5.html#form-basics">Forms</a></li>
+            <li><a href="learnings/Web/docs/html5.html#validation">Validation</a></li>
+            <li><a href="learnings/Web/docs/html5.html#dialog">dialog</a></li>
+            <li><a href="learnings/Web/docs/html5.html#names-roles">Accessibility</a></li>
+          </ul>
         </div>
       </div>
 
-      <div class="track todo">
+      <div class="track web">
         <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Vue</h3>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Web/docs/css.html">CSS: The Box Model, Flexbox, Grid and Responsive Layout</a></h3>
+          <p class="path">learnings/Web/docs/css.html</p>
         </div>
         <div>
-          <p>The reactivity model, components, the composition API, routing and state.</p>
+          <p>Cascade and specificity, the box model, units, flexbox, grid, custom properties, dark mode, responsive layout and a debugging table, with sizes measured in headless Chrome.</p>
+          <ul class="chips">
+            <li><a href="learnings/Web/docs/css.html#specificity">Specificity</a></li>
+            <li><a href="learnings/Web/docs/css.html#box-model">Box model</a></li>
+            <li><a href="learnings/Web/docs/css.html#flex-axes">Flexbox</a></li>
+            <li><a href="learnings/Web/docs/css.html#grid-tracks">Grid</a></li>
+            <li><a href="learnings/Web/docs/css.html#dark-mode">Dark mode</a></li>
+            <li><a href="learnings/Web/docs/css.html#media-queries">Responsive</a></li>
+            <li><a href="learnings/Web/docs/css.html#debugging">Debugging</a></li>
+          </ul>
         </div>
       </div>
 
-      <div class="track todo">
+      <div class="track web">
         <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Angular</h3>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Web/docs/sass.html">Sass: Variables, Nesting, Mixins and What Plain CSS Now Does</a></h3>
+          <p class="path">learnings/Web/docs/sass.html</p>
         </div>
         <div>
-          <p>Components, templates, services and dependency injection, RxJS basics and routing.</p>
+          <p>Sass as a compiler: variables, nesting, modules, mixins, functions, @extend, loops and maps, and what plain CSS now does without it.</p>
+          <ul class="chips">
+            <li><a href="learnings/Web/docs/sass.html#variables">Variables</a></li>
+            <li><a href="learnings/Web/docs/sass.html#nesting">Nesting</a></li>
+            <li><a href="learnings/Web/docs/sass.html#partials">@use and modules</a></li>
+            <li><a href="learnings/Web/docs/sass.html#mixins">Mixins</a></li>
+            <li><a href="learnings/Web/docs/sass.html#maps">Maps and tokens</a></li>
+            <li><a href="learnings/Web/docs/sass.html#bank">Bank in Sass</a></li>
+            <li><a href="learnings/Web/docs/sass.html#plain-css">Sass or plain CSS</a></li>
+          </ul>
         </div>
       </div>
 
-      <div class="track todo">
+      <div class="track web">
         <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Svelte</h3>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Web/docs/tailwind.html">Tailwind CSS: Utility-First Styling, Variants and Extracting Components</a></h3>
+          <p class="path">learnings/Web/docs/tailwind.html</p>
         </div>
         <div>
-          <p>Compiled components, reactivity, stores, and SvelteKit in outline.</p>
+          <p>Tailwind v4 from the build outwards: how a class becomes CSS, scales, responsive and state variants, dark mode, @theme, and extracting repetition.</p>
+          <ul class="chips">
+            <li><a href="learnings/Web/docs/tailwind.html#class-to-css">Class to CSS</a></li>
+            <li><a href="learnings/Web/docs/tailwind.html#bank-page">Bank page rebuilt</a></li>
+            <li><a href="learnings/Web/docs/tailwind.html#responsive">Responsive</a></li>
+            <li><a href="learnings/Web/docs/tailwind.html#state">State variants</a></li>
+            <li><a href="learnings/Web/docs/tailwind.html#theme">Theme tokens</a></li>
+            <li><a href="learnings/Web/docs/tailwind.html#dynamic">Missing classes</a></li>
+            <li><a href="learnings/Web/docs/tailwind.html#choose">Which to pick</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track web">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Web/docs/bootstrap.html">Bootstrap: The Grid, Components, Utilities and Theming</a></h3>
+          <p class="path">learnings/Web/docs/bootstrap.html</p>
+        </div>
+        <div>
+          <p>The 12-column grid, utilities, core components, JS plugins, theming with CSS and Sass variables, dark mode, bundle size, and when a framework gets in the way.</p>
+          <ul class="chips">
+            <li><a href="learnings/Web/docs/bootstrap.html#grid-measured">Grid measured</a></li>
+            <li><a href="learnings/Web/docs/bootstrap.html#utilities">Utilities</a></li>
+            <li><a href="learnings/Web/docs/bootstrap.html#bank-page">Bank page</a></li>
+            <li><a href="learnings/Web/docs/bootstrap.html#plugins">Plugins</a></li>
+            <li><a href="learnings/Web/docs/bootstrap.html#sass">Sass theming</a></li>
+            <li><a href="learnings/Web/docs/bootstrap.html#size">Bundle size</a></li>
+            <li><a href="learnings/Web/docs/bootstrap.html#when">When to use it</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track web">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Web/docs/vue.html">Vue: Reactivity, Components, the Composition API, Routing and State</a></h3>
+          <p class="path">learnings/Web/docs/vue.html</p>
+        </div>
+        <div>
+          <p>Vue 3 through one small bank app: reactivity, single-file components, composables, Vue Router, Pinia, a Vitest component test and the production build.</p>
+          <ul class="chips">
+            <li><a href="learnings/Web/docs/vue.html#reactivity">Reactivity</a></li>
+            <li><a href="learnings/Web/docs/vue.html#templates">Template syntax</a></li>
+            <li><a href="learnings/Web/docs/vue.html#composables">Composables</a></li>
+            <li><a href="learnings/Web/docs/vue.html#router">Routing</a></li>
+            <li><a href="learnings/Web/docs/vue.html#pinia">Pinia</a></li>
+            <li><a href="learnings/Web/docs/vue.html#testing">Testing</a></li>
+            <li><a href="learnings/Web/docs/vue.html#vs-react">Vue vs React</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track web">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Web/docs/svelte.html">Svelte: Compiled Components, Runes, Stores and SvelteKit in Outline</a></h3>
+          <p class="path">learnings/Web/docs/svelte.html</p>
+        </div>
+        <div>
+          <p>Compiler instead of a virtual DOM, runes, snippets, shared state and stores, a bank app with fetching, Vitest, build sizes, SvelteKit in outline.</p>
+          <ul class="chips">
+            <li><a href="learnings/Web/docs/svelte.html#compiled">Compiler output</a></li>
+            <li><a href="learnings/Web/docs/svelte.html#state">Runes</a></li>
+            <li><a href="learnings/Web/docs/svelte.html#props">Props</a></li>
+            <li><a href="learnings/Web/docs/svelte.html#effects">Effects</a></li>
+            <li><a href="learnings/Web/docs/svelte.html#shared">Shared state</a></li>
+            <li><a href="learnings/Web/docs/svelte.html#bank-app">Bank app</a></li>
+            <li><a href="learnings/Web/docs/svelte.html#sveltekit">SvelteKit</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track web">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Web/docs/angular.html">Angular: Components, Templates, Dependency Injection, RxJS and Routing</a></h3>
+          <p class="path">learnings/Web/docs/angular.html</p>
+        </div>
+        <div>
+          <p>Standalone components, template syntax, signals, services and DI, HttpClient, RxJS, reactive forms, routing with a guard and a lazy route, tests and the build.</p>
+          <ul class="chips">
+            <li><a href="learnings/Web/docs/angular.html#component">Components</a></li>
+            <li><a href="learnings/Web/docs/angular.html#templates">Templates</a></li>
+            <li><a href="learnings/Web/docs/angular.html#signals">Signals</a></li>
+            <li><a href="learnings/Web/docs/angular.html#services">DI</a></li>
+            <li><a href="learnings/Web/docs/angular.html#rxjs">RxJS</a></li>
+            <li><a href="learnings/Web/docs/angular.html#forms">Forms</a></li>
+            <li><a href="learnings/Web/docs/angular.html#routing">Routing</a></li>
+          </ul>
         </div>
       </div>
 
     </div>
   </section>
 
-  <section class="group" id="planned-databases">
-    <p class="eyebrow">Planned, not written yet</p>
+  <section class="group" id="databases">
+    <p class="eyebrow">2 written, 9 planned</p>
     <h2>Databases and Data Stores</h2>
     <p>One tutorial per store: what it is good at, how to model data for it, and the commands you actually use, on a small running example.</p>
 
     <div class="track-list">
+
+      <div class="track db">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Databases/docs/sql.html">SQL: Joins, Grouping, Window Functions and Query Plans</a></h3>
+          <p class="path">learnings/Databases/docs/sql.html</p>
+        </div>
+        <div>
+          <p>Joins, grouping, CTEs, window functions, indexes and reading a query plan on one small bank schema, with 10 exercises. Every query was run on SQLite.</p>
+          <ul class="chips">
+            <li><a href="learnings/Databases/docs/sql.html#part-joins">Joins</a></li>
+            <li><a href="learnings/Databases/docs/sql.html#part-grouping">Grouping</a></li>
+            <li><a href="learnings/Databases/docs/sql.html#cte">CTEs</a></li>
+            <li><a href="learnings/Databases/docs/sql.html#part-windows">Window functions</a></li>
+            <li><a href="learnings/Databases/docs/sql.html#part-indexes">Indexes</a></li>
+            <li><a href="learnings/Databases/docs/sql.html#explain">Query plans</a></li>
+            <li><a href="learnings/Databases/docs/sql.html#part-exercises">Exercises</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track db">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Databases/docs/sqlite.html">SQLite: The Single-File Database</a></h3>
+          <p class="path">learnings/Databases/docs/sqlite.html</p>
+        </div>
+        <div>
+          <p>The single-file database: when to choose it, flexible types and STRICT, locking, WAL mode, PRAGMAs, backups, JSON, full-text search and its limits.</p>
+          <ul class="chips">
+            <li><a href="learnings/Databases/docs/sqlite.html#when">When to choose it</a></li>
+            <li><a href="learnings/Databases/docs/sqlite.html#strict">STRICT tables</a></li>
+            <li><a href="learnings/Databases/docs/sqlite.html#locks">Locking</a></li>
+            <li><a href="learnings/Databases/docs/sqlite.html#part-wal">WAL mode</a></li>
+            <li><a href="learnings/Databases/docs/sqlite.html#pragmas">PRAGMAs</a></li>
+            <li><a href="learnings/Databases/docs/sqlite.html#backup">Backups</a></li>
+            <li><a href="learnings/Databases/docs/sqlite.html#limits">Limits</a></li>
+          </ul>
+        </div>
+      </div>
 
       <div class="track todo">
         <div>
@@ -2313,16 +2482,6 @@
         </div>
         <div>
           <p>InnoDB, indexes, isolation levels, replication, and how it differs from PostgreSQL in practice.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>SQLite</h3>
-        </div>
-        <div>
-          <p>The single-file database: when it is the right choice, WAL mode, and its limits.</p>
         </div>
       </div>
 
@@ -2399,170 +2558,383 @@
     </div>
   </section>
 
-  <section class="group" id="planned-apis">
-    <p class="eyebrow">Planned, not written yet</p>
+  <section class="group" id="apis">
+    <p class="eyebrow">10 tutorials</p>
     <h2>APIs, Formats and Tools</h2>
     <p>The formats and protocols services speak, and the tools for calling and testing them.</p>
 
     <div class="track-list">
 
-      <div class="track todo">
+      <div class="track api">
         <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Postman</h3>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/APIs/docs/json.html">JSON: The Format, JSON Schema and the Edge Cases</a></h3>
+          <p class="path">learnings/APIs/docs/json.html</p>
         </div>
         <div>
-          <p>Collections, environments and variables, tests and scripts, and running a collection in CI.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>cURL and HTTPie</h3>
-        </div>
-        <div>
-          <p>Calling and debugging any API from the terminal: headers, bodies, auth and timing.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>JSON</h3>
-        </div>
-        <div>
-          <p>The format precisely, JSON Schema for validation, and the edge cases around numbers and dates.</p>
+          <p>The format precisely, the traps in numbers, dates, null and duplicate keys, Python and Node handling, JSON Schema, JSON Lines and jq.</p>
+          <ul class="chips">
+            <li><a href="learnings/APIs/docs/json.html#grammar">Grammar</a></li>
+            <li><a href="learnings/APIs/docs/json.html#numbers">Numbers and 2^53</a></li>
+            <li><a href="learnings/APIs/docs/json.html#dates">Dates</a></li>
+            <li><a href="learnings/APIs/docs/json.html#null-missing">null vs missing</a></li>
+            <li><a href="learnings/APIs/docs/json.html#part-code">Python and Node</a></li>
+            <li><a href="learnings/APIs/docs/json.html#schema">JSON Schema</a></li>
+            <li><a href="learnings/APIs/docs/json.html#jsonl">JSON Lines and jq</a></li>
+          </ul>
         </div>
       </div>
 
-      <div class="track todo">
+      <div class="track api">
         <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>XML</h3>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/APIs/docs/curl-httpie.html">cURL and HTTPie: Calling and Debugging APIs from the Terminal</a></h3>
+          <p class="path">learnings/APIs/docs/curl-httpie.html</p>
         </div>
         <div>
-          <p>Elements, attributes and namespaces, XPath, and where XML is still the standard.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>YAML</h3>
-        </div>
-        <div>
-          <p>The syntax and its traps: indentation, anchors, and values that change type by accident.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>GraphQL</h3>
-        </div>
-        <div>
-          <p>Schemas, queries and mutations, resolvers, the N+1 problem, and when it fits better than REST.</p>
+          <p>Calling and debugging any API from the terminal: headers, JSON and form bodies, auth, cookies, timeouts, retries and timing, all run against a small local bank API.</p>
+          <ul class="chips">
+            <li><a href="learnings/APIs/docs/curl-httpie.html#verbose">Reading -v</a></li>
+            <li><a href="learnings/APIs/docs/curl-httpie.html#json-body">JSON bodies</a></li>
+            <li><a href="learnings/APIs/docs/curl-httpie.html#forms">Forms and upload</a></li>
+            <li><a href="learnings/APIs/docs/curl-httpie.html#auth">Auth</a></li>
+            <li><a href="learnings/APIs/docs/curl-httpie.html#timing">Timing</a></li>
+            <li><a href="learnings/APIs/docs/curl-httpie.html#exit-codes">Exit codes</a></li>
+            <li><a href="learnings/APIs/docs/curl-httpie.html#httpie">HTTPie</a></li>
+            <li><a href="learnings/APIs/docs/curl-httpie.html#checklist">Debugging checklist</a></li>
+          </ul>
         </div>
       </div>
 
-      <div class="track todo">
+      <div class="track api">
         <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>SOAP</h3>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/APIs/docs/yaml.html">YAML: The Syntax and Its Traps</a></h3>
+          <p class="path">learnings/APIs/docs/yaml.html</p>
         </div>
         <div>
-          <p>Envelopes, WSDL and XML schemas, and working with the enterprise services that still use it.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>gRPC and Protocol Buffers</h3>
-        </div>
-        <div>
-          <p>Defining services in .proto files, the four call types, and backward-compatible changes.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>OpenAPI and Swagger</h3>
-        </div>
-        <div>
-          <p>Describing a REST API in one file, then generating docs, clients and tests from it.</p>
+          <p>Indentation, quoting, block strings, values that change type by accident (no, 1.10, 0755, 12:30), anchors, safe loading and schema checks.</p>
+          <ul class="chips">
+            <li><a href="learnings/APIs/docs/yaml.html#indentation">Indentation</a></li>
+            <li><a href="learnings/APIs/docs/yaml.html#quoting">Quoting</a></li>
+            <li><a href="learnings/APIs/docs/yaml.html#multiline">Multi-line strings</a></li>
+            <li><a href="learnings/APIs/docs/yaml.html#norway">Norway problem</a></li>
+            <li><a href="learnings/APIs/docs/yaml.html#versions">YAML 1.1 vs 1.2</a></li>
+            <li><a href="learnings/APIs/docs/yaml.html#anchors">Anchors and merge</a></li>
+            <li><a href="learnings/APIs/docs/yaml.html#safe-load">safe_load</a></li>
+            <li><a href="learnings/APIs/docs/yaml.html#traps">Traps table</a></li>
+          </ul>
         </div>
       </div>
 
-      <div class="track todo">
+      <div class="track api">
         <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>WebSockets</h3>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/APIs/docs/xml.html">XML: Elements, Namespaces, XPath and Where It Is Still the Standard</a></h3>
+          <p class="path">learnings/APIs/docs/xml.html</p>
         </div>
         <div>
-          <p>The handshake, messages and heartbeats, reconnection, and scaling beyond one server.</p>
+          <p>Elements, attributes and namespaces, ElementTree, XPath, XSD validation, streaming big files, XML vs JSON, and entity attacks (XXE).</p>
+          <ul class="chips">
+            <li><a href="learnings/APIs/docs/xml.html#shape">Document shape</a></li>
+            <li><a href="learnings/APIs/docs/xml.html#default-ns">Namespace trap</a></li>
+            <li><a href="learnings/APIs/docs/xml.html#et-read">ElementTree</a></li>
+            <li><a href="learnings/APIs/docs/xml.html#xpath-et">XPath</a></li>
+            <li><a href="learnings/APIs/docs/xml.html#xsd">XSD</a></li>
+            <li><a href="learnings/APIs/docs/xml.html#iterparse">iterparse</a></li>
+            <li><a href="learnings/APIs/docs/xml.html#vs-json">XML vs JSON</a></li>
+            <li><a href="learnings/APIs/docs/xml.html#entities">Security</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track api">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/APIs/docs/graphql.html">GraphQL: Schemas, Resolvers and the N+1 Problem</a></h3>
+          <p class="path">learnings/APIs/docs/graphql.html</p>
+        </div>
+        <div>
+          <p>Schema language, queries, variables and mutations, resolvers, errors, the N+1 problem and DataLoader, pagination, limits, and GraphQL or REST.</p>
+          <ul class="chips">
+            <li><a href="learnings/APIs/docs/graphql.html#sdl">Schema language</a></li>
+            <li><a href="learnings/APIs/docs/graphql.html#variables">Queries and variables</a></li>
+            <li><a href="learnings/APIs/docs/graphql.html#execution">Resolver tree</a></li>
+            <li><a href="learnings/APIs/docs/graphql.html#errors">Errors and partial data</a></li>
+            <li><a href="learnings/APIs/docs/graphql.html#n-plus-one">N+1 and DataLoader</a></li>
+            <li><a href="learnings/APIs/docs/graphql.html#limits">Depth and cost limits</a></li>
+            <li><a href="learnings/APIs/docs/graphql.html#graphql-or-rest">GraphQL or REST</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track api">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/APIs/docs/websockets.html">WebSockets: The Handshake, Heartbeats and Scaling Past One Server</a></h3>
+          <p class="path">learnings/APIs/docs/websockets.html</p>
+        </div>
+        <div>
+          <p>The HTTP upgrade and frames, a broadcast server, ping and pong, close codes, reconnection with backoff, slow consumers, auth, proxies and scaling.</p>
+          <ul class="chips">
+            <li><a href="learnings/APIs/docs/websockets.html#handshake">Upgrade handshake</a></li>
+            <li><a href="learnings/APIs/docs/websockets.html#frames">Frames and opcodes</a></li>
+            <li><a href="learnings/APIs/docs/websockets.html#broadcast">Broadcast</a></li>
+            <li><a href="learnings/APIs/docs/websockets.html#heartbeats">Heartbeats</a></li>
+            <li><a href="learnings/APIs/docs/websockets.html#reconnect">Reconnection</a></li>
+            <li><a href="learnings/APIs/docs/websockets.html#backpressure">Backpressure</a></li>
+            <li><a href="learnings/APIs/docs/websockets.html#scaling">Scaling past one server</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track api">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/APIs/docs/openapi.html">OpenAPI and Swagger: One File That Describes a REST API</a></h3>
+          <p class="path">learnings/APIs/docs/openapi.html</p>
+        </div>
+        <div>
+          <p>Describing a REST API in one YAML file, then validating it and getting docs, a client, contract checks and fuzz tests from it.</p>
+          <ul class="chips">
+            <li><a href="learnings/APIs/docs/openapi.html#shape">The document</a></li>
+            <li><a href="learnings/APIs/docs/openapi.html#schemas">Schemas and $ref</a></li>
+            <li><a href="learnings/APIs/docs/openapi.html#validate">Validating</a></li>
+            <li><a href="learnings/APIs/docs/openapi.html#fastapi">Code-first</a></li>
+            <li><a href="learnings/APIs/docs/openapi.html#contract">Contract tests</a></li>
+            <li><a href="learnings/APIs/docs/openapi.html#client">Generated client</a></li>
+            <li><a href="learnings/APIs/docs/openapi.html#breaking">Breaking changes</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track api">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/APIs/docs/grpc.html">gRPC and Protocol Buffers: Services, Streaming and Safe Schema Changes</a></h3>
+          <p class="path">learnings/APIs/docs/grpc.html</p>
+        </div>
+        <div>
+          <p>Defining services in .proto files, the wire format, the four call types, deadlines, and backward-compatible changes.</p>
+          <ul class="chips">
+            <li><a href="learnings/APIs/docs/grpc.html#messages">Messages</a></li>
+            <li><a href="learnings/APIs/docs/grpc.html#wire">Wire format</a></li>
+            <li><a href="learnings/APIs/docs/grpc.html#service">Four call types</a></li>
+            <li><a href="learnings/APIs/docs/grpc.html#deadlines">Deadlines</a></li>
+            <li><a href="learnings/APIs/docs/grpc.html#status">Status codes</a></li>
+            <li><a href="learnings/APIs/docs/grpc.html#add-field">Schema changes</a></li>
+            <li><a href="learnings/APIs/docs/grpc.html#choose">gRPC, REST or GraphQL</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track api">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/APIs/docs/postman.html">Postman: Collections, Environments, Tests and Running Them in CI</a></h3>
+          <p class="path">learnings/APIs/docs/postman.html</p>
+        </div>
+        <div>
+          <p>A collection as a JSON file, variable scopes, environments, test scripts and a login-then-token chain, run with Newman and wired into CI.</p>
+          <ul class="chips">
+            <li><a href="learnings/APIs/docs/postman.html#collection">Collection file</a></li>
+            <li><a href="learnings/APIs/docs/postman.html#variables">Variable scopes</a></li>
+            <li><a href="learnings/APIs/docs/postman.html#tests">Test scripts</a></li>
+            <li><a href="learnings/APIs/docs/postman.html#chain">Token chain</a></li>
+            <li><a href="learnings/APIs/docs/postman.html#newman">Newman runs</a></li>
+            <li><a href="learnings/APIs/docs/postman.html#reporters">JUnit report</a></li>
+            <li><a href="learnings/APIs/docs/postman.html#secrets">Secrets</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track api">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/APIs/docs/soap.html">SOAP: Envelopes, WSDL and Calling a Service You Did Not Design</a></h3>
+          <p class="path">learnings/APIs/docs/soap.html</p>
+        </div>
+        <div>
+          <p>Envelope, SOAPAction and faults sent with curl, a WSDL read top-down, then calling the service from Python with zeep and hiding it behind REST.</p>
+          <ul class="chips">
+            <li><a href="learnings/APIs/docs/soap.html#envelope">Envelope</a></li>
+            <li><a href="learnings/APIs/docs/soap.html#faults">Faults</a></li>
+            <li><a href="learnings/APIs/docs/soap.html#wsdl">Reading a WSDL</a></li>
+            <li><a href="learnings/APIs/docs/soap.html#zeep">zeep client</a></li>
+            <li><a href="learnings/APIs/docs/soap.html#ws-security">WS-Security</a></li>
+            <li><a href="learnings/APIs/docs/soap.html#failures">Common failures</a></li>
+            <li><a href="learnings/APIs/docs/soap.html#adapter">REST adapter</a></li>
+          </ul>
         </div>
       </div>
 
     </div>
   </section>
 
-  <section class="group" id="planned-packages">
-    <p class="eyebrow">Planned, not written yet</p>
+  <section class="group" id="packages">
+    <p class="eyebrow">8 written, 3 planned</p>
     <h2>Package and Environment Tools</h2>
     <p>Installing dependencies reproducibly in Python, JavaScript and beyond: what each tool does and when to pick it.</p>
 
     <div class="track-list">
 
-      <div class="track todo">
+      <div class="track pkg">
         <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>pip</h3>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Packages/docs/npm.html">npm: package.json, the Lock File, Scripts and Workspaces</a></h3>
+          <p class="path">learnings/Packages/docs/npm.html</p>
         </div>
         <div>
-          <p>Installing and pinning, requirements files, constraints, and how dependency resolution works.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>pip-tools</h3>
-        </div>
-        <div>
-          <p>Compiling a locked requirements file from a short list of direct dependencies.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Poetry</h3>
-        </div>
-        <div>
-          <p>pyproject.toml, the lock file, dependency groups, virtual environments and publishing.</p>
+          <p>package.json, semantic versions, the lock file and npm ci, scripts, npx, audit and workspaces, run on npm 10.</p>
+          <ul class="chips">
+            <li><a href="learnings/Packages/docs/npm.html#package-json">package.json</a></li>
+            <li><a href="learnings/Packages/docs/npm.html#semver">Version ranges</a></li>
+            <li><a href="learnings/Packages/docs/npm.html#install-ci">Lock file and npm ci</a></li>
+            <li><a href="learnings/Packages/docs/npm.html#scripts">Scripts</a></li>
+            <li><a href="learnings/Packages/docs/npm.html#outdated">Audit and update</a></li>
+            <li><a href="learnings/Packages/docs/npm.html#workspaces">Workspaces</a></li>
+            <li><a href="learnings/Packages/docs/npm.html#pack">npm pack</a></li>
+          </ul>
         </div>
       </div>
 
-      <div class="track todo">
+      <div class="track pkg">
         <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>uv</h3>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Packages/docs/pip.html">pip: Installing, Pinning and How Dependency Resolution Works</a></h3>
+          <p class="path">learnings/Packages/docs/pip.html</p>
         </div>
         <div>
-          <p>The fast all-in-one tool: installing Python itself, projects, lock files and running scripts.</p>
+          <p>Installing and pinning, version specifiers, requirements and constraints files, and how the backtracking resolver works.</p>
+          <ul class="chips">
+            <li><a href="learnings/Packages/docs/pip.html#specifiers">Specifiers</a></li>
+            <li><a href="learnings/Packages/docs/pip.html#requirements">Requirements files</a></li>
+            <li><a href="learnings/Packages/docs/pip.html#constraints">Constraints</a></li>
+            <li><a href="learnings/Packages/docs/pip.html#resolver">Resolver</a></li>
+            <li><a href="learnings/Packages/docs/pip.html#hashes">Hashes</a></li>
+            <li><a href="learnings/Packages/docs/pip.html#offline">Offline installs</a></li>
+            <li><a href="learnings/Packages/docs/pip.html#troubleshooting">Troubleshooting</a></li>
+          </ul>
         </div>
       </div>
 
-      <div class="track todo">
+      <div class="track pkg">
         <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>pipx</h3>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Packages/docs/pip-tools.html">pip-tools: A Locked requirements.txt from a Short List</a></h3>
+          <p class="path">learnings/Packages/docs/pip-tools.html</p>
         </div>
         <div>
-          <p>Installing command-line tools in isolation so they never clash with a project.</p>
+          <p>Compiling a locked requirements file from a short list of direct dependencies with pip-compile, and applying it with pip-sync.</p>
+          <ul class="chips">
+            <li><a href="learnings/Packages/docs/pip-tools.html#compile">pip-compile</a></li>
+            <li><a href="learnings/Packages/docs/pip-tools.html#sync">pip-sync</a></li>
+            <li><a href="learnings/Packages/docs/pip-tools.html#upgrade">Upgrades</a></li>
+            <li><a href="learnings/Packages/docs/pip-tools.html#layers">Dev layers</a></li>
+            <li><a href="learnings/Packages/docs/pip-tools.html#hashes">Hashes</a></li>
+            <li><a href="learnings/Packages/docs/pip-tools.html#platforms">Per-Python locks</a></li>
+            <li><a href="learnings/Packages/docs/pip-tools.html#recap">Cheat sheet</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track pkg">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Packages/docs/uv.html">uv: One Fast Tool for Python Versions, Projects and Lock Files</a></h3>
+          <p class="path">learnings/Packages/docs/uv.html</p>
+        </div>
+        <div>
+          <p>One fast tool for Python versions, projects, the universal uv.lock, single-file scripts, uvx and pip-style commands.</p>
+          <ul class="chips">
+            <li><a href="learnings/Packages/docs/uv.html#init">Project</a></li>
+            <li><a href="learnings/Packages/docs/uv.html#lock">uv.lock</a></li>
+            <li><a href="learnings/Packages/docs/uv.html#sync-run">Sync and run</a></li>
+            <li><a href="learnings/Packages/docs/uv.html#groups">Groups</a></li>
+            <li><a href="learnings/Packages/docs/uv.html#python">Python versions</a></li>
+            <li><a href="learnings/Packages/docs/uv.html#scripts">Scripts and uvx</a></li>
+            <li><a href="learnings/Packages/docs/uv.html#cache">Cache and speed</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track pkg">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Packages/docs/poetry.html">Poetry: pyproject.toml, the Lock File, Groups and Publishing</a></h3>
+          <p class="path">learnings/Packages/docs/poetry.html</p>
+        </div>
+        <div>
+          <p>pyproject.toml as Poetry 2 writes it, caret and tilde limits, poetry.lock, groups, virtual environments, build and publish.</p>
+          <ul class="chips">
+            <li><a href="learnings/Packages/docs/poetry.html#new">pyproject.toml</a></li>
+            <li><a href="learnings/Packages/docs/poetry.html#constraints">Caret and tilde</a></li>
+            <li><a href="learnings/Packages/docs/poetry.html#lock">poetry.lock</a></li>
+            <li><a href="learnings/Packages/docs/poetry.html#commands">install, lock, update</a></li>
+            <li><a href="learnings/Packages/docs/poetry.html#groups">Groups</a></li>
+            <li><a href="learnings/Packages/docs/poetry.html#venvs">Environments</a></li>
+            <li><a href="learnings/Packages/docs/poetry.html#build">Build and publish</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track pkg">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Packages/docs/yarn.html">Yarn: Classic, Berry, Plug'n'Play and Moving from npm</a></h3>
+          <p class="path">learnings/Packages/docs/yarn.html</p>
+        </div>
+        <div>
+          <p>Classic versus Berry, pinning a version, yarn.lock, Plug'n'Play, zero-installs, workspaces and a tested move from npm.</p>
+          <ul class="chips">
+            <li><a href="learnings/Packages/docs/yarn.html#classic-berry">Classic vs Berry</a></li>
+            <li><a href="learnings/Packages/docs/yarn.html#pinning">Pinning</a></li>
+            <li><a href="learnings/Packages/docs/yarn.html#yarn-lock">yarn.lock</a></li>
+            <li><a href="learnings/Packages/docs/yarn.html#command-map">npm to Yarn</a></li>
+            <li><a href="learnings/Packages/docs/yarn.html#pnp">Plug'n'Play</a></li>
+            <li><a href="learnings/Packages/docs/yarn.html#workspaces">Workspaces</a></li>
+            <li><a href="learnings/Packages/docs/yarn.html#from-npm">Moving from npm</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track pkg">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Packages/docs/pnpm.html">pnpm: The Content-Addressed Store and Strict node_modules</a></h3>
+          <p class="path">learnings/Packages/docs/pnpm.html</p>
+        </div>
+        <div>
+          <p>The content-addressed store, hard links and clones, strict node_modules, filters, workspace: and importing from npm.</p>
+          <ul class="chips">
+            <li><a href="learnings/Packages/docs/pnpm.html#idea">The store</a></li>
+            <li><a href="learnings/Packages/docs/pnpm.html#layout">node_modules/.pnpm</a></li>
+            <li><a href="learnings/Packages/docs/pnpm.html#hard-links">Hard links</a></li>
+            <li><a href="learnings/Packages/docs/pnpm.html#strict">Strictness</a></li>
+            <li><a href="learnings/Packages/docs/pnpm.html#disk">Disk use</a></li>
+            <li><a href="learnings/Packages/docs/pnpm.html#workspaces">Workspaces</a></li>
+            <li><a href="learnings/Packages/docs/pnpm.html#compare">npm, Yarn or pnpm</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track pkg">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Packages/docs/pipx.html">pipx: Python Command-Line Tools, Each in Its Own Environment</a></h3>
+          <p class="path">learnings/Packages/docs/pipx.html</p>
+        </div>
+        <div>
+          <p>Installing Python command-line tools so each gets its own virtual environment: install, run, inject, upgrade, pin, and pipx versus uv tool.</p>
+          <ul class="chips">
+            <li><a href="learnings/Packages/docs/pipx.html#problem">The conflict</a></li>
+            <li><a href="learnings/Packages/docs/pipx.html#install">What lands on disk</a></li>
+            <li><a href="learnings/Packages/docs/pipx.html#run">pipx run</a></li>
+            <li><a href="learnings/Packages/docs/pipx.html#inject">Plugins</a></li>
+            <li><a href="learnings/Packages/docs/pipx.html#versions">After a Python upgrade</a></li>
+            <li><a href="learnings/Packages/docs/pipx.html#uv-tool">pipx or uv tool</a></li>
+            <li><a href="learnings/Packages/docs/pipx.html#troubleshooting">Troubleshooting</a></li>
+          </ul>
         </div>
       </div>
 
@@ -2573,36 +2945,6 @@
         </div>
         <div>
           <p>Environments that include non-Python libraries, channels, and when to prefer it over pip.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>npm</h3>
-        </div>
-        <div>
-          <p>package.json, the lock file, scripts, semantic versions and workspaces.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Yarn</h3>
-        </div>
-        <div>
-          <p>Classic versus Berry, workspaces, Plug and Play, and moving from npm.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>pnpm</h3>
-        </div>
-        <div>
-          <p>The content-addressed store, strict node_modules and fast monorepo installs.</p>
         </div>
       </div>
 
@@ -2633,6 +2975,6 @@
   </div>
 </main>
 
-<script src="learnings/assets/tutorial.js?v=21"></script>
+<script src="learnings/assets/tutorial.js?v=22"></script>
 </body>
 </html>
