@@ -63,8 +63,8 @@
 }
 </script>
 <!-- seo:end -->
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
-<link rel="stylesheet" href="learnings/assets/tutorial.css?v=17">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600&display=swap">
+<link rel="stylesheet" href="learnings/assets/tutorial.css?v=18">
 </head>
 <body data-track="hub">
 
@@ -126,6 +126,7 @@
           <li><a href="#cloud"><span>Cloud and DevOps</span><span class="count">12</span></a></li>
           <li><a href="#engineering"><span>Senior Skills</span><span class="count">7</span></a></li>
           <li><a href="#ai"><span>AI Engineering</span><span class="count">7</span></a></li>
+          <li><a href="#claude"><span>Claude</span><span class="count">1</span></a></li>
           <li class="nav-label">Planned</li>
           <li><a href="#planned-languages"><span>Languages</span><span class="count">12</span></a></li>
           <li><a href="#planned-web"><span>Web Frontend</span><span class="count">9</span></a></li>
@@ -154,6 +155,7 @@
     <li><a href="#cloud">Cloud and DevOps</a></li>
     <li><a href="#engineering">Senior Skills</a></li>
     <li><a href="#ai">AI Engineering</a></li>
+    <li><a href="#claude">Claude</a></li>
     <li><a href="#planned-languages">Planned: Languages</a></li>
     <li><a href="#planned-web">Planned: Web Frontend</a></li>
     <li><a href="#planned-databases">Planned: Databases</a></li>
@@ -1297,7 +1299,7 @@
   <section class="group" id="cloud">
     <p class="eyebrow">Running a service</p>
     <h2>Cloud, Containers and DevOps</h2>
-    <p>What it takes to run a service, not only write it. Short text and diagrams that do the explaining. Topics 1 to 6 show output from real runs; the cluster and cloud-provider pages say on the page what was not run.</p>
+    <p>What it takes to run a service, not only write it. Short text and diagrams that do the explaining. Most topics show output from real runs; the Terraform and cloud-provider pages say on the page what was not run.</p>
 
     <div class="track-list">
 
@@ -1470,7 +1472,7 @@
           <p class="path">learnings/Cloud/docs/kubernetes.html</p>
         </div>
         <div>
-          <p>How a cluster keeps a bank API running: the reconcile loop, Deployments, Services, Ingress, config, probes, autoscaling, rollouts and a debugging decision diagram. Manifests are schema-validated; cluster commands were not run.</p>
+          <p>How a cluster keeps a bank API running: the reconcile loop, Deployments, Services, Ingress, config, probes, autoscaling, rollouts and a debugging decision diagram. Run on a single-node Docker Desktop cluster; Ingress routing and autoscaling need add-ons and are shown without them.</p>
           <ul class="chips">
             <li><a href="learnings/Cloud/docs/kubernetes.html#architecture">Control plane, nodes</a></li>
             <li><a href="learnings/Cloud/docs/kubernetes.html#reconcile">Reconcile loop</a></li>
@@ -2036,6 +2038,36 @@
             <li><a href="learnings/AI/docs/ml-basics.html#serving">Batch vs online</a></li>
             <li><a href="learnings/AI/docs/ml-basics.html#drift">Drift</a></li>
             <li><a href="learnings/AI/docs/ml-basics.html#interview">Interview questions</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="group" id="claude">
+    <p class="eyebrow">Working with an AI assistant</p>
+    <h2>Claude</h2>
+    <p>Claude and Claude Code, the coding assistant that runs in the terminal. A slide deck, not a page of notes: one idea per slide, most of them a moving picture.</p>
+
+    <div class="track-list">
+
+      <div class="track claude">
+        <div>
+          <p class="step">Claude Code</p>
+          <h3><a href="learnings/Claude/docs/claude-code-quick-slides.html">Claude Code: Quick Slides</a></h3>
+          <p class="path">learnings/Claude/docs/claude-code-quick-slides.html</p>
+        </div>
+        <div>
+          <p>Prompts, CLAUDE.md, commands, skills, agents, hooks, plugins, permissions, tokens and limits. Pick a version by role, then move with the arrow keys or Space.</p>
+          <ul class="chips">
+            <li><a href="learnings/Claude/docs/claude-code-quick-slides.html#short">Short: 27 slides</a></li>
+            <li><a href="learnings/Claude/docs/claude-code-quick-slides.html#mini">Mini: moving pictures</a></li>
+            <li><a href="learnings/Claude/docs/claude-code-quick-slides.html#everyone">Everyone: how to ask</a></li>
+            <li><a href="learnings/Claude/docs/claude-code-quick-slides.html#dev">Dev/QA: Claude Code in sixteen steps</a></li>
+            <li><a href="learnings/Claude/docs/claude-code-quick-slides.html#designer">Designer</a></li>
+            <li><a href="learnings/Claude/docs/claude-code-quick-slides.html#product">Product</a></li>
+            <li><a href="learnings/Claude/docs/claude-code-quick-slides.html#project">Project</a></li>
           </ul>
         </div>
       </div>
@@ -2617,6 +2649,6 @@
   </div>
 </main>
 
-<script src="learnings/assets/tutorial.js?v=17"></script>
+<script src="learnings/assets/tutorial.js?v=18"></script>
 </body>
 </html>
