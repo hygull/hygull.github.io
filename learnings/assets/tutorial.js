@@ -42,12 +42,16 @@
     engineering: { links: [["engineering", "Senior Skills", "index.html#engineering"]] },
     ai: { links: [["ai", "AI Engineering", "index.html#ai"]] }
   };
+  /* true when the reader's device asks for reduced motion: no reveals and no seasons then */
+  var calm = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  var seasonsOn = !calm && !!document.createElement("canvas").getContext;
+  /* where the site starts, worked out from this script's own address, so links work from any folder */
+  var ownScript = document.currentScript || document.querySelector('script[src*="assets/tutorial.js"]');
+  var siteRoot = ownScript ? ownScript.src.replace(/learnings\/assets\/tutorial\.js.*$/, "") : "";
   var topbarEl = document.querySelector("header.topbar[data-nav]");
   if (topbarEl && NAV[topbarEl.getAttribute("data-nav")]) {
     var navDef = NAV[topbarEl.getAttribute("data-nav")];
     var navCurrent = topbarEl.getAttribute("data-current");
-    var ownScript = document.currentScript || document.querySelector('script[src*="assets/tutorial.js"]');
-    var siteRoot = ownScript ? ownScript.src.replace(/learnings\/assets\/tutorial\.js.*$/, "") : "";
     var make = function (tag, attrs, text) {
       var el = document.createElement(tag);
       Object.keys(attrs || {}).forEach(function (k) { el.setAttribute(k, attrs[k]); });
@@ -75,6 +79,14 @@
     if (document.getElementById("toc")) {               // a tutorial page: chapter menu (small screens) and search
       toolsEl.appendChild(make("button", { "class": "btn", id: "menu", type: "button", "aria-expanded": "false" }, "Chapters"));
       toolsEl.appendChild(make("input", { id: "q", type: "search", placeholder: "Search chapters", "aria-label": "Search chapters" }));
+    }
+    if (seasonsOn) {
+      /* season dropdown: a pill showing the season's name with the real <select> laid invisibly over it, so the
+         bar stays narrow while the open list has full labels. Drawn empty here; seasons.js fills it in. */
+      var seasonPick = make("label", { "class": "btn season-pick" });
+      seasonPick.appendChild(make("span", { "class": "season-name" }, "Season"));
+      seasonPick.appendChild(make("select", { "class": "season-select", "aria-label": "Background season", disabled: "" }));
+      toolsEl.appendChild(seasonPick);
     }
     toolsEl.appendChild(make("button", { "class": "btn", id: "theme", type: "button" }, "Dark mode"));
     barIn.appendChild(toolsEl);
@@ -427,7 +439,6 @@
 
   /* 2. Tutorial cards and chapters rise into place as they scroll into view. Only elements still below the screen
         are hidden first, so nothing the reader can already see disappears; skipped for reduced motion. */
-  var calm = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
   if (!calm && "IntersectionObserver" in window) {
     var arrivals = new IntersectionObserver(function (entries) {
       var order = 0;
@@ -444,6 +455,15 @@
       el.classList.add("reveal");
       arrivals.observe(el);
     });
+  }
+
+  /* 3. Seasons: a quiet background that follows India's six seasons. It lives in its own file, seasons.js,
+        fetched after the page so it never delays reading, and not at all when reduced motion is asked for. */
+  if (seasonsOn && siteRoot) {
+    var seasonsTag = document.createElement("script");
+    seasonsTag.src = siteRoot + "learnings/assets/seasons.js?v=1";
+    seasonsTag.async = true;
+    document.body.appendChild(seasonsTag);
   }
 
   /* Chapters: sidebar, prev/next, scroll spy, search */
