@@ -100,8 +100,11 @@ def describe(path, source):
         desc = shorten(text(lead.group(1))) if lead else h1
     folder = path.split("/")[1]
     if folder == "Python":
-        current = re.search(r'<a href="[^"]*#([a-z-]+)" aria-current="true">(.*?)</a>', body)
-        group = (text(current.group(2)), current.group(1))
+        # the top bar is drawn by tutorial.js; the page only names its group, and index.html holds the group's title
+        anchor = re.search(r'<header class="topbar" data-nav="python" data-current="([a-z-]+)"', body).group(1)
+        home = open("index.html", encoding="utf-8").read()
+        title = re.search(r'<section class="group" id="%s">.*?<h2>(.*?)</h2>' % anchor, home, re.S).group(1)
+        group = (text(title), anchor)
     else:
         group = FOLDER_GROUP[folder]
     name = h1

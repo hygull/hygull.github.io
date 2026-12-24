@@ -13,6 +13,74 @@
     try { localStorage.setItem(key, value); } catch (e) { /* storage blocked: theme just will not persist */ }
   }
 
+  /* Top bar. A page carries only <header class="topbar" data-nav="GROUP" data-current="KEY"></header>; the bar is
+     drawn here from this one list, so a new page or a renamed group is a one-line change. Each link is
+     [key, label, path from the site root]. Every bar ends with Archive; the brand links to the home page.
+     tools/update_seo.py reads data-nav / data-current too (for breadcrumbs). */
+  var NAV = {
+    home: { label: "Site", brand: "hygull", links: [["learnings", "Learnings", "index.html"]] },
+    frontend: { links: [
+      ["react", "React", "learnings/React/docs/react-tutorial.html"],
+      ["react-practice", "React practice", "learnings/React/docs/react-practice.html"],
+      ["next", "Next.js", "learnings/Next/docs/next-tutorial.html"],
+      ["next-practice", "Next practice", "learnings/Next/docs/next-practice.html"],
+      ["react-vs-next", "React vs Next", "learnings/Next_React/docs/react-vs-next.html"],
+      ["design", "Design", "learnings/Design/docs/design-to-code.html"]
+    ] },
+    python: { label: "Python paths", links: [
+      ["python-basics", "Python Basics", "index.html#python-basics"],
+      ["python-advanced", "Python Advanced", "index.html#python-advanced"],
+      ["python-practice", "Python in Practice", "index.html#python-practice"],
+      ["python-design", "Python Design", "index.html#python-design"]
+    ] },
+    system: { links: [["system-design", "System Design", "index.html#system-design"]] },
+    bash: { links: [["bash", "Bash Notes", "learnings/Bash/docs/bash-notes.html"]] },
+    go: { links: [["go", "Go", "index.html#go"]] },
+    qa: { links: [["qa", "QA", "index.html#qa"]] },
+    redis: { links: [["redis", "Redis", "index.html#redis"]] },
+    cloud: { links: [["cloud", "Cloud and DevOps", "index.html#cloud"]] },
+    engineering: { links: [["engineering", "Senior Skills", "index.html#engineering"]] },
+    ai: { links: [["ai", "AI Engineering", "index.html#ai"]] }
+  };
+  var topbarEl = document.querySelector("header.topbar[data-nav]");
+  if (topbarEl && NAV[topbarEl.getAttribute("data-nav")]) {
+    var navDef = NAV[topbarEl.getAttribute("data-nav")];
+    var navCurrent = topbarEl.getAttribute("data-current");
+    var ownScript = document.currentScript || document.querySelector('script[src*="assets/tutorial.js"]');
+    var siteRoot = ownScript ? ownScript.src.replace(/learnings\/assets\/tutorial\.js.*$/, "") : "";
+    var make = function (tag, attrs, text) {
+      var el = document.createElement(tag);
+      Object.keys(attrs || {}).forEach(function (k) { el.setAttribute(k, attrs[k]); });
+      if (text) el.textContent = text;
+      return el;
+    };
+    var barIn = make("div", { "class": "topbar-in" });
+    barIn.appendChild(make("a", { "class": "brand", href: siteRoot + "index.html" }, navDef.brand || "Learnings"));
+    var navEl = make("nav", { "class": "tracks", "aria-label": navDef.label || "Tutorials" });
+    navDef.links.concat([["archive", "Archive", "archive.html"]]).forEach(function (link) {
+      var a = make("a", { href: siteRoot + link[2] }, link[1]);
+      /* "page" when the link is this very page, "true" when it is the group this page belongs to */
+      if (link[0] === navCurrent) a.setAttribute("aria-current", link[2].indexOf("#") === -1 ? "page" : "true");
+      navEl.appendChild(a);
+    });
+    barIn.appendChild(navEl);
+    var toolsEl = make("div", { "class": "tools" });
+    if (document.querySelector("#hub .group")) {        // the landing page: List / Grid / Cards
+      var views = make("div", { "class": "view-switch", role: "group", "aria-label": "Layout" });
+      [["list", "List"], ["grid", "Grid"], ["card", "Cards"]].forEach(function (v) {
+        views.appendChild(make("button", { "class": "btn", type: "button", "data-set-view": v[0], "aria-pressed": v[0] === "list" ? "true" : "false" }, v[1]));
+      });
+      toolsEl.appendChild(views);
+    }
+    if (document.getElementById("toc")) {               // a tutorial page: chapter menu (small screens) and search
+      toolsEl.appendChild(make("button", { "class": "btn", id: "menu", type: "button", "aria-expanded": "false" }, "Chapters"));
+      toolsEl.appendChild(make("input", { id: "q", type: "search", placeholder: "Search chapters", "aria-label": "Search chapters" }));
+    }
+    toolsEl.appendChild(make("button", { "class": "btn", id: "theme", type: "button" }, "Dark mode"));
+    barIn.appendChild(toolsEl);
+    topbarEl.appendChild(barIn);
+  }
+
   /* Theme toggle */
   var saved = readStore(THEME_KEY);
   if (saved === "light" || saved === "dark") root.setAttribute("data-theme", saved);
