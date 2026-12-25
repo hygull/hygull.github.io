@@ -4,6 +4,13 @@ What changed on [hygull.github.io](https://hygull.github.io/), newest first, fro
 2017. Entries from November 2026 on are per day; the earlier years are summarised from the commit history, and
 the pages they mention now live under [Archive](https://hygull.github.io/archive.html).
 
+## 25 December 2026
+
+### Added
+
+- **Databases and Data Stores is complete** with four more tutorials, each run against a real server in a
+  throwaway container: Elasticsearch and OpenSearch, Cassandra, Neo4j and Kafka. The group now has 11 pages.
+
 ## 24 December 2026
 
 ### Added
@@ -19,13 +26,15 @@ the pages they mention now live under [Archive](https://hygull.github.io/archive
   earlier look stays available as "Classic" in the top bar.
 - **Page motion:** headers rise in, sections appear as they scroll into view, the profile wheel turns, and a
   line under the top bar shows reading progress.
-- **Thirty-four planned tutorials written** (the first six batches of the roadmap), each with examples that were
+- **Forty planned tutorials written** (the first seven batches of the roadmap), each with examples that were
   run before publishing:
   - Web Frontend (complete, 9 pages): JavaScript, HTML5, CSS, Sass, Tailwind CSS, Bootstrap, Vue, Svelte, Angular.
   - APIs and Formats (complete, 10 pages): JSON, YAML, XML, cURL and HTTPie, Postman, OpenAPI and Swagger,
     GraphQL, gRPC and Protocol Buffers, WebSockets, SOAP.
+  - Databases: SQL (with 10 exercises), SQLite, PostgreSQL, MySQL, MongoDB, DynamoDB, ClickHouse, each run
+    against a real server in a throwaway container.
+  - Redis: a general Redis tutorial beside the Pub/Sub notes.
   - Languages: Node.js, TypeScript, C, C++, Ruby.
-  - Databases: SQL (with 10 exercises), SQLite.
   - Package Tools: npm, Yarn, pnpm, pip, pip-tools, pipx, uv, Poetry.
 
   The five planned groups are now real groups that list written and planned pages together.

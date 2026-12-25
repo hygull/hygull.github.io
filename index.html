@@ -106,14 +106,14 @@
           <li><a href="#bash"><span>Bash</span><span class="count">1</span></a></li>
           <li><a href="#go"><span>Go</span><span class="count">6</span></a></li>
           <li><a href="#qa"><span>QA and Testing</span><span class="count">1</span></a></li>
-          <li><a href="#redis"><span>Redis</span><span class="count">1</span></a></li>
+          <li><a href="#redis"><span>Redis</span><span class="count">2</span></a></li>
           <li><a href="#cloud"><span>Cloud and DevOps</span><span class="count">12</span></a></li>
           <li><a href="#engineering"><span>Senior Skills</span><span class="count">7</span></a></li>
           <li><a href="#ai"><span>AI Engineering</span><span class="count">7</span></a></li>
           <li><a href="#claude"><span>Claude</span><span class="count">1</span></a></li>
           <li><a href="#languages"><span>Languages</span><span class="count">5</span></a></li>
           <li><a href="#web"><span>Web Frontend</span><span class="count">9</span></a></li>
-          <li><a href="#databases"><span>Databases</span><span class="count">2</span></a></li>
+          <li><a href="#databases"><span>Databases</span><span class="count">11</span></a></li>
           <li><a href="#apis"><span>APIs and Formats</span><span class="count">10</span></a></li>
           <li><a href="#packages"><span>Package Tools</span><span class="count">8</span></a></li>
         </ol>
@@ -1266,13 +1266,22 @@
         </div>
       </div>
 
-      <div class="track todo">
+      <div class="track redis">
         <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Redis</h3>
+          <p class="step">Topic 2</p>
+          <h3><a href="learnings/Redis/docs/redis.html">Redis: Data Types, Expiry, Persistence, Transactions and Running It Safely</a></h3>
+          <p class="path">learnings/Redis/docs/redis.html</p>
         </div>
         <div>
-          <p>Strings, hashes, sorted sets and streams, expiry, persistence, and patterns such as caching, locks and rate limits.</p>
+          <p>Data types with real uses, expiry and eviction, MULTI, WATCH and Lua, pipelines, locks, rate limiters, persistence and security basics.</p>
+          <ul class="chips">
+            <li><a href="learnings/Redis/docs/redis.html#types">Data types</a></li>
+            <li><a href="learnings/Redis/docs/redis.html#expiry">Expiry and eviction</a></li>
+            <li><a href="learnings/Redis/docs/redis.html#multi">MULTI and WATCH</a></li>
+            <li><a href="learnings/Redis/docs/redis.html#rate-limit">Rate limiters</a></li>
+            <li><a href="learnings/Redis/docs/redis.html#persistence">Persistence</a></li>
+            <li><a href="learnings/Redis/docs/redis.html#security">Security</a></li>
+          </ul>
         </div>
       </div>
 
@@ -2419,7 +2428,7 @@
   </section>
 
   <section class="group" id="databases">
-    <p class="eyebrow">2 written, 9 planned</p>
+    <p class="eyebrow">11 tutorials</p>
     <h2>Databases and Data Stores</h2>
     <p>One tutorial per store: what it is good at, how to model data for it, and the commands you actually use, on a small running example.</p>
 
@@ -2465,93 +2474,182 @@
         </div>
       </div>
 
-      <div class="track todo">
+      <div class="track db">
         <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>PostgreSQL</h3>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Databases/docs/postgresql.html">PostgreSQL: MVCC, Indexes, Query Plans, JSONB and Running It Well</a></h3>
+          <p class="path">learnings/Databases/docs/postgresql.html</p>
         </div>
         <div>
-          <p>Data types, indexes, transactions and MVCC, JSONB, EXPLAIN, and the extensions worth knowing.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>MySQL</h3>
-        </div>
-        <div>
-          <p>InnoDB, indexes, isolation levels, replication, and how it differs from PostgreSQL in practice.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>MongoDB</h3>
-        </div>
-        <div>
-          <p>Documents and collections, schema design, the aggregation pipeline, indexes and replica sets.</p>
+          <p>What makes PostgreSQL different: MVCC and isolation with two real sessions, locks, reading EXPLAIN, index types, JSONB, vacuum, backups, psycopg 3.</p>
+          <ul class="chips">
+            <li><a href="learnings/Databases/docs/postgresql.html#mvcc">MVCC</a></li>
+            <li><a href="learnings/Databases/docs/postgresql.html#isolation">Isolation levels</a></li>
+            <li><a href="learnings/Databases/docs/postgresql.html#explain">Reading EXPLAIN</a></li>
+            <li><a href="learnings/Databases/docs/postgresql.html#index-types">Index types</a></li>
+            <li><a href="learnings/Databases/docs/postgresql.html#jsonb">JSONB</a></li>
+            <li><a href="learnings/Databases/docs/postgresql.html#vacuum">Vacuum</a></li>
+            <li><a href="learnings/Databases/docs/postgresql.html#python">psycopg 3</a></li>
+          </ul>
         </div>
       </div>
 
-      <div class="track todo">
+      <div class="track db">
         <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Elasticsearch and OpenSearch</h3>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Databases/docs/mysql.html">MySQL: InnoDB, Indexes, Transactions, Replication and What Differs from PostgreSQL</a></h3>
+          <p class="path">learnings/Databases/docs/mysql.html</p>
         </div>
         <div>
-          <p>The inverted index, mappings and analysers, queries and aggregations, shards and replicas.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Cassandra</h3>
-        </div>
-        <div>
-          <p>Partition and clustering keys, tunable consistency, and modelling tables around queries.</p>
-        </div>
-      </div>
-
-      <div class="track todo">
-        <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>DynamoDB</h3>
-        </div>
-        <div>
-          <p>Keys and indexes, single-table design, capacity modes and streams.</p>
+          <p>InnoDB and its clustered primary key, type and charset traps, EXPLAIN, gap locks and a real deadlock, JSON, online DDL, and MySQL vs PostgreSQL.</p>
+          <ul class="chips">
+            <li><a href="learnings/Databases/docs/mysql.html#charset">utf8 vs utf8mb4</a></li>
+            <li><a href="learnings/Databases/docs/mysql.html#sql-mode">sql_mode</a></li>
+            <li><a href="learnings/Databases/docs/mysql.html#clustered">Clustered primary key</a></li>
+            <li><a href="learnings/Databases/docs/mysql.html#explain">Reading EXPLAIN</a></li>
+            <li><a href="learnings/Databases/docs/mysql.html#gap-locks">Gap locks</a></li>
+            <li><a href="learnings/Databases/docs/mysql.html#online-ddl">Online DDL</a></li>
+            <li><a href="learnings/Databases/docs/mysql.html#vs-postgres">MySQL vs PostgreSQL</a></li>
+          </ul>
         </div>
       </div>
 
-      <div class="track todo">
+      <div class="track db">
         <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Neo4j</h3>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Databases/docs/mongodb.html">MongoDB: Documents, Queries, Indexes, Aggregation and Modelling Data</a></h3>
+          <p class="path">learnings/Databases/docs/mongodb.html</p>
         </div>
         <div>
-          <p>Nodes, relationships and Cypher, and when a graph beats joins.</p>
+          <p>Documents and BSON, queries and update operators, indexes read with explain, the aggregation pipeline, embed or reference, transactions and replica sets.</p>
+          <ul class="chips">
+            <li><a href="learnings/Databases/docs/mongodb.html#insert-find">Query operators</a></li>
+            <li><a href="learnings/Databases/docs/mongodb.html#explain">Indexes and explain</a></li>
+            <li><a href="learnings/Databases/docs/mongodb.html#pipeline">Aggregation</a></li>
+            <li><a href="learnings/Databases/docs/mongodb.html#embed-reference">Embed or reference</a></li>
+            <li><a href="learnings/Databases/docs/mongodb.html#transactions">Transactions</a></li>
+            <li><a href="learnings/Databases/docs/mongodb.html#pymongo">PyMongo</a></li>
+            <li><a href="learnings/Databases/docs/mongodb.html#vs-postgres">MongoDB or PostgreSQL</a></li>
+          </ul>
         </div>
       </div>
 
-      <div class="track todo">
+      <div class="track db">
         <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>ClickHouse</h3>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Databases/docs/dynamodb.html">DynamoDB: Keys, Access Patterns, Single-Table Design and Capacity</a></h3>
+          <p class="path">learnings/Databases/docs/dynamodb.html</p>
         </div>
         <div>
-          <p>Columnar storage, MergeTree tables and fast analytics over large event data.</p>
+          <p>Partition and sort keys, the item API, Query vs Scan, indexes, a single-table bank design, transactions and capacity units, run on DynamoDB Local.</p>
+          <ul class="chips">
+            <li><a href="learnings/Databases/docs/dynamodb.html#keys">Keys</a></li>
+            <li><a href="learnings/Databases/docs/dynamodb.html#conditions">Condition expressions</a></li>
+            <li><a href="learnings/Databases/docs/dynamodb.html#query-scan">Query vs Scan</a></li>
+            <li><a href="learnings/Databases/docs/dynamodb.html#indexes">Secondary indexes</a></li>
+            <li><a href="learnings/Databases/docs/dynamodb.html#single-table">Single-table design</a></li>
+            <li><a href="learnings/Databases/docs/dynamodb.html#transactions">Transactions</a></li>
+            <li><a href="learnings/Databases/docs/dynamodb.html#capacity">Capacity units</a></li>
+          </ul>
         </div>
       </div>
 
-      <div class="track todo">
+      <div class="track db">
         <div>
-          <p class="step"><span class="badge">To do</span></p>
-          <h3>Kafka</h3>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Databases/docs/clickhouse.html">ClickHouse: Columnar Storage, MergeTree and Fast Analytics</a></h3>
+          <p class="path">learnings/Databases/docs/clickhouse.html</p>
         </div>
         <div>
-          <p>Topics, partitions and consumer groups, delivery guarantees, and using a log as the backbone of a system.</p>
+          <p>Column stores, MergeTree sorting keys, parts and merges, compression, materialised views, mutations, TTL and batching, on 10 million rows.</p>
+          <ul class="chips">
+            <li><a href="learnings/Databases/docs/clickhouse.html#oltp-olap">Rows vs columns</a></li>
+            <li><a href="learnings/Databases/docs/clickhouse.html#table">MergeTree table</a></li>
+            <li><a href="learnings/Databases/docs/clickhouse.html#parts">Parts and merges</a></li>
+            <li><a href="learnings/Databases/docs/clickhouse.html#sorting-key">Sorting key</a></li>
+            <li><a href="learnings/Databases/docs/clickhouse.html#mv">Materialised views</a></li>
+            <li><a href="learnings/Databases/docs/clickhouse.html#batches">Insert in batches</a></li>
+            <li><a href="learnings/Databases/docs/clickhouse.html#vs-postgres">ClickHouse or PostgreSQL</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track db">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Databases/docs/elasticsearch.html">Elasticsearch and OpenSearch: Inverted Indexes, Mappings, Relevance and Aggregations</a></h3>
+          <p class="path">learnings/Databases/docs/elasticsearch.html</p>
+        </div>
+        <div>
+          <p>Inverted index, shards, text vs keyword, analyzers, refresh, query DSL, BM25, aggregations on 300k transactions, reindex behind an alias, Python.</p>
+          <ul class="chips">
+            <li><a href="learnings/Databases/docs/elasticsearch.html#inverted-index">Inverted index</a></li>
+            <li><a href="learnings/Databases/docs/elasticsearch.html#mappings">Mappings</a></li>
+            <li><a href="learnings/Databases/docs/elasticsearch.html#analyzers">Analyzers</a></li>
+            <li><a href="learnings/Databases/docs/elasticsearch.html#query-dsl">Query DSL</a></li>
+            <li><a href="learnings/Databases/docs/elasticsearch.html#relevance">Relevance</a></li>
+            <li><a href="learnings/Databases/docs/elasticsearch.html#aggs">Aggregations</a></li>
+            <li><a href="learnings/Databases/docs/elasticsearch.html#reindex">Reindex and aliases</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track db">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Databases/docs/cassandra.html">Cassandra: Partition Keys, Query-First Modelling, Consistency Levels and Writes at Scale</a></h3>
+          <p class="path">learnings/Databases/docs/cassandra.html</p>
+        </div>
+        <div>
+          <p>Token ring, partition and clustering keys, one table per query, write path and tombstones, consistency levels, LWT, buckets, Python driver.</p>
+          <ul class="chips">
+            <li><a href="learnings/Databases/docs/cassandra.html#partitions">Partition keys</a></li>
+            <li><a href="learnings/Databases/docs/cassandra.html#query-first">Query-first modelling</a></li>
+            <li><a href="learnings/Databases/docs/cassandra.html#write-path">Write path</a></li>
+            <li><a href="learnings/Databases/docs/cassandra.html#ttl">Tombstones</a></li>
+            <li><a href="learnings/Databases/docs/cassandra.html#levels">Consistency levels</a></li>
+            <li><a href="learnings/Databases/docs/cassandra.html#lwt">Lightweight transactions</a></li>
+            <li><a href="learnings/Databases/docs/cassandra.html#python">Python driver</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track db">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Databases/docs/neo4j.html">Neo4j: Graphs, Cypher, Traversals and When a Graph Database Pays Off</a></h3>
+          <p class="path">learnings/Databases/docs/neo4j.html</p>
+        </div>
+        <div>
+          <p>Property graphs and Cypher: MERGE vs CREATE, paths, constraints and PROFILE, LOAD CSV, a money-cycle fraud query, and a recursive CTE comparison.</p>
+          <ul class="chips">
+            <li><a href="learnings/Databases/docs/neo4j.html#model">Property graph</a></li>
+            <li><a href="learnings/Databases/docs/neo4j.html#merge">MERGE trap</a></li>
+            <li><a href="learnings/Databases/docs/neo4j.html#paths">Paths</a></li>
+            <li><a href="learnings/Databases/docs/neo4j.html#indexes">PROFILE</a></li>
+            <li><a href="learnings/Databases/docs/neo4j.html#fraud">Fraud cycle</a></li>
+            <li><a href="learnings/Databases/docs/neo4j.html#vs-sql">Graph or SQL</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="track db">
+        <div>
+          <p class="step">Tutorial</p>
+          <h3><a href="learnings/Databases/docs/kafka.html">Kafka: Topics, Partitions, Consumer Groups and Delivery Guarantees</a></h3>
+          <p class="path">learnings/Databases/docs/kafka.html</p>
+        </div>
+        <div>
+          <p>Kafka as a log: partitions and keys, consumer groups and rebalancing, lag, delivery guarantees with a real duplicate, compaction, Python client.</p>
+          <ul class="chips">
+            <li><a href="learnings/Databases/docs/kafka.html#log">The log</a></li>
+            <li><a href="learnings/Databases/docs/kafka.html#keys">Keys and partitions</a></li>
+            <li><a href="learnings/Databases/docs/kafka.html#groups">Consumer groups</a></li>
+            <li><a href="learnings/Databases/docs/kafka.html#lag">Lag</a></li>
+            <li><a href="learnings/Databases/docs/kafka.html#delivery">Delivery semantics</a></li>
+            <li><a href="learnings/Databases/docs/kafka.html#compaction">Compacted topics</a></li>
+            <li><a href="learnings/Databases/docs/kafka.html#choosing">Kafka vs queues</a></li>
+          </ul>
         </div>
       </div>
 

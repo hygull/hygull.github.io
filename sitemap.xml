@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hygull.github.io/</loc><lastmod>2026-12-24</lastmod><priority>1.0</priority></url>
+  <url><loc>https://hygull.github.io/</loc><lastmod>2026-12-25</lastmod><priority>1.0</priority></url>
   <url><loc>https://hygull.github.io/archive.html</loc><lastmod>2026-12-24</lastmod><priority>0.3</priority></url>
   <url><loc>https://hygull.github.io/learnings/AI/docs/agents-tool-use.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/AI/docs/embeddings-vector-search.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
@@ -33,6 +33,15 @@
   <url><loc>https://hygull.github.io/learnings/Cloud/docs/observability.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Cloud/docs/security-basics.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Cloud/docs/terraform.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Databases/docs/cassandra.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Databases/docs/clickhouse.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Databases/docs/dynamodb.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Databases/docs/elasticsearch.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Databases/docs/kafka.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Databases/docs/mongodb.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Databases/docs/mysql.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Databases/docs/neo4j.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Databases/docs/postgresql.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Databases/docs/sql.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Databases/docs/sqlite.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Design/docs/design-to-code.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
@@ -91,6 +100,7 @@
   <url><loc>https://hygull.github.io/learnings/React/docs/react-practice.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/React/docs/react-tutorial.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/Redis/docs/redis-pubsub.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://hygull.github.io/learnings/Redis/docs/redis.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/SystemDesign/docs/sd-api-design.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/SystemDesign/docs/sd-architecture.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://hygull.github.io/learnings/SystemDesign/docs/sd-building-blocks.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
