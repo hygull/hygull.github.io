@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Hidden page: not linked from anywhere, not in sitemap.xml, kept out of tools/update_seo.py
+     (its glob is learnings/*/docs/*.html; this file is under roadmap/). Unhide by moving it to
+     learnings/Career/docs/, removing the robots meta, adding a group to index.html and running update_seo.py. -->
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Roadmap to Chief Architect | Rishikesh Agrawani</title>
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600&display=swap">
+<link rel="stylesheet" href="../../assets/tutorial.css?v=22">
+</head>
+<body data-track="craft">
+<header class="topbar" data-nav="engineering" data-current="career"></header>
+
+<div class="shell">
+  <aside class="side">
+    <p class="side-label">Roadmap chapters</p>
+    <nav id="toc" aria-label="Chapters"></nav>
+  </aside>
+
+  <main>
+    <div class="page-head">
+      <p class="eyebrow">Career roadmap &middot; private</p>
+      <h1>Roadmap to Chief Architect</h1>
+      <p class="lead">From practice head to chief architect: where the role sits, which certificates to take and in what order, how to prepare and practise, and the evidence that matters more than any certificate.</p>
+    </div>
+
+    <div class="chapters">
+
+      <section class="chapter part" id="part-where">
+        <h2>Where it sits</h2>
+        <p class="kind">Part 1 of 4 &middot; the ladder and the two tracks</p>
+        <ul>
+          <li><a href="#path">The path so far</a></li>
+          <li><a href="#tracks">Two tracks after practice head</a></li>
+          <li><a href="#levels">Architect titles by level</a></li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="path">
+        <h2>The path so far</h2>
+        <p class="kind"><a href="#part-where">Where it sits</a></p>
+        <figure class="diagram">
+          <script type="text/x-mermaid">
+flowchart LR
+  A["Full stack<br/>engineer"] --> B["Staff<br/>engineer"]
+  B --> C["Principal<br/>engineer"]
+  C --> D["Practice<br/>head"]
+  D ==> E["Chief<br/>Architect"]
+          </script>
+          <figcaption>Done so far, and the target.</figcaption>
+        </figure>
+      </section>
+
+      <section class="chapter" id="tracks">
+        <h2>Two tracks after practice head</h2>
+        <p class="kind"><a href="#part-where">Where it sits</a></p>
+        <figure class="diagram">
+          <script type="text/x-mermaid">
+flowchart TB
+  P["Practice head"] --> M["Management track"]
+  P --> T["Technical track"]
+  M --> M1["Director of<br/>Engineering"] --> M2["VP<br/>Engineering"] --> M3["CTO"]
+  T --> T1["Enterprise<br/>Architect"] --> T2["Chief<br/>Architect"]
+          </script>
+          <figcaption>Management leads people and budget; the technical track leads design decisions.</figcaption>
+        </figure>
+        <div class="scroll">
+          <table>
+            <thead><tr><th></th><th>Director / VP</th><th>Chief Architect</th></tr></thead>
+            <tbody>
+              <tr><td>Owns</td><td>People, budget, delivery</td><td>Technology direction, standards</td></tr>
+              <tr><td>Direct reports</td><td>Many</td><td>Few or none</td></tr>
+              <tr><td>Measured by</td><td>Teams shipping</td><td>Decisions that hold up</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="chapter" id="levels">
+        <h2>Architect titles by level</h2>
+        <p class="kind"><a href="#part-where">Where it sits</a></p>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Title</th><th>Level</th><th>Scope</th></tr></thead>
+            <tbody>
+              <tr><td>Solution Architect</td><td>Below or about principal</td><td>One system</td></tr>
+              <tr><td>Lead Architect</td><td>About principal</td><td>One product</td></tr>
+              <tr><td><b>Enterprise Architect</b></td><td>Practice head, director</td><td>Many teams</td></tr>
+              <tr><td><b>Chief Architect</b></td><td>About VP</td><td>Whole company</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note"><b>Rule:</b> a plain "Architect" title is sideways or down from here. Aim for Enterprise or Chief.</p>
+      </section>
+
+      <section class="chapter part" id="part-certs">
+        <h2>Certificates</h2>
+        <p class="kind">Part 2 of 4 &middot; which ones, in what order</p>
+        <ul>
+          <li><a href="#cert-pick">The pick</a></li>
+          <li><a href="#aws">AWS: Associate, then Professional</a></li>
+          <li><a href="#order">Order and timeline</a></li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="cert-pick">
+        <h2>The pick</h2>
+        <p class="kind"><a href="#part-certs">Certificates</a></p>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Priority</th><th>Certificate</th><th>Proves</th></tr></thead>
+            <tbody>
+              <tr><td><b>1</b></td><td>AWS Solutions Architect: Associate, then Professional</td><td>Designing at scale on a cloud</td></tr>
+              <tr><td><b>2</b></td><td>TOGAF Enterprise Architecture: Foundation, then Practitioner</td><td>Governance, roadmaps, business alignment</td></tr>
+              <tr><td>Later</td><td>Open CA (Open Group Certified Architect)</td><td>Peer-reviewed real work, no exam</td></tr>
+              <tr><td>Optional</td><td>CKA (Kubernetes)</td><td>Platform and containers</td></tr>
+              <tr><td>Optional</td><td>CISSP-ISSAP</td><td>Security architecture</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="chapter" id="aws">
+        <h2>AWS: Associate, then Professional</h2>
+        <p class="kind"><a href="#part-certs">Certificates</a></p>
+        <p>Associate is not a formal prerequisite, but with only a few services known it is the safer first step.</p>
+        <div class="scroll">
+          <table>
+            <thead><tr><th></th><th>Associate (SAA)</th><th>Professional (SAP)</th></tr></thead>
+            <tbody>
+              <tr><td>Assumes</td><td>About 1 year hands-on</td><td>About 2 years designing at scale</td></tr>
+              <tr><td>Covers</td><td>EC2, S3, VPC, IAM, RDS, Lambda, ELB, autoscaling</td><td>Multi-account, hybrid network, migration, cost</td></tr>
+              <tr><td>Questions</td><td>Which service fits</td><td>Several work; pick the best</td></tr>
+              <tr><td>Prep</td><td>4 to 8 weeks</td><td>2 to 3 months after SAA</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figure class="diagram">
+          <script type="text/x-mermaid">
+flowchart LR
+  K["System design<br/>already known"] --> S["Learn AWS<br/>names and limits"]
+  S --> L["Hands-on<br/>free tier"]
+  L --> X["Practice<br/>exams"]
+  X --> Y["Pass SAA"]
+          </script>
+          <figcaption>Caching, queues, replication carry over; mostly the AWS vocabulary is new.</figcaption>
+        </figure>
+      </section>
+
+      <section class="chapter" id="order">
+        <h2>Order and timeline</h2>
+        <p class="kind"><a href="#part-certs">Certificates</a></p>
+        <figure class="diagram">
+          <script type="text/x-mermaid">
+flowchart LR
+  A["AWS SAA<br/>months 1 to 2"] --> B["AWS SAP<br/>months 4 to 8"]
+  A --> C["TOGAF Foundation<br/>alongside"]
+  C --> D["TOGAF Practitioner"]
+  B --> E["Open CA<br/>after 2 to 3 years"]
+  D --> E
+          </script>
+          <figcaption>Rough plan. Take SAP while SAA is fresh.</figcaption>
+        </figure>
+      </section>
+
+      <section class="chapter part" id="part-prep">
+        <h2>Preparation</h2>
+        <p class="kind">Part 3 of 4 &middot; courses, practice, routine</p>
+        <ul>
+          <li><a href="#prep-loop">The study loop</a></li>
+          <li><a href="#prep-aws">AWS: courses and practice exams</a></li>
+          <li><a href="#prep-labs">AWS: hands-on labs</a></li>
+          <li><a href="#prep-togaf">TOGAF: how to prepare</a></li>
+          <li><a href="#prep-arch">Practising the architect role</a></li>
+          <li><a href="#prep-week">A weekly routine</a></li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="prep-loop">
+        <h2>The study loop</h2>
+        <p class="kind"><a href="#part-prep">Preparation</a></p>
+        <figure class="diagram">
+          <script type="text/x-mermaid">
+flowchart LR
+  G["Exam guide<br/>domains"] --> C["Course<br/>video"]
+  C --> L["Build it<br/>hands-on"]
+  L --> P["Practice<br/>exam"]
+  P --> W["Review every<br/>wrong answer"]
+  W --> C
+  P -->|"80 percent<br/>three times"| B["Book exam"]
+          </script>
+          <figcaption>Same loop for every certificate. Book only when practice scores hold steady.</figcaption>
+        </figure>
+      </section>
+
+      <section class="chapter" id="prep-aws">
+        <h2>AWS: courses and practice exams</h2>
+        <p class="kind"><a href="#part-prep">Preparation</a></p>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Kind</th><th>Resource</th><th>Use it for</th></tr></thead>
+            <tbody>
+              <tr><td>Official, free</td><td><a href="https://aws.amazon.com/certification/">AWS Certification</a>: exam guide per exam</td><td>The list of domains: study only what is on it</td></tr>
+              <tr><td>Official, free</td><td><a href="https://skillbuilder.aws/">AWS Skill Builder</a>: exam prep course, official sample questions</td><td>First pass, and the question style</td></tr>
+              <tr><td>Official, free</td><td><a href="https://aws.amazon.com/architecture/well-architected/">Well-Architected Framework</a>: six pillars</td><td>The way SAP answers are judged</td></tr>
+              <tr><td>Course</td><td>Adrian Cantrill (SAA, SAP)</td><td>Deep, with labs; best for real understanding</td></tr>
+              <tr><td>Course</td><td>Stephane Maarek (SAA, SAP, on Udemy)</td><td>Faster, exam-focused</td></tr>
+              <tr><td>Practice exams</td><td>Tutorials Dojo (Jon Bonso)</td><td>Closest to the real questions, with explanations</td></tr>
+              <tr><td>Reading</td><td>AWS whitepapers and the AWS Architecture Blog</td><td>SAP scenarios: migration, multi-account, DR</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note"><b>Pick one course, not three.</b> Course + practice exams + labs is enough.</p>
+      </section>
+
+      <section class="chapter" id="prep-labs">
+        <h2>AWS: hands-on labs</h2>
+        <p class="kind"><a href="#part-prep">Preparation</a></p>
+        <p>Build these in a personal free-tier account, smallest first. Delete each one after.</p>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>#</th><th>Build</th><th>Covers</th><th>Exam</th></tr></thead>
+            <tbody>
+              <tr><td>0</td><td>Billing alarm, budget, MFA on root, an IAM admin user</td><td>Safety first</td><td>SAA</td></tr>
+              <tr><td>1</td><td>Static site: S3 + CloudFront + Route 53</td><td>Storage, CDN, DNS</td><td>SAA</td></tr>
+              <tr><td>2</td><td>VPC by hand: public and private subnets, NAT, security groups</td><td>Networking</td><td>SAA</td></tr>
+              <tr><td>3</td><td>Three-tier app: ALB + autoscaling EC2 + RDS Multi-AZ</td><td>HA, scaling</td><td>SAA</td></tr>
+              <tr><td>4</td><td>Serverless API: API Gateway + Lambda + DynamoDB</td><td>Serverless</td><td>SAA</td></tr>
+              <tr><td>5</td><td>Decouple with SQS and SNS; add a dead-letter queue</td><td>Messaging</td><td>SAA</td></tr>
+              <tr><td>6</td><td>Same app in Terraform or CloudFormation</td><td>Infrastructure as code</td><td>Both</td></tr>
+              <tr><td>7</td><td>AWS Organizations: two accounts, SCPs, cross-account role</td><td>Multi-account</td><td>SAP</td></tr>
+              <tr><td>8</td><td>Backup and restore to a second region; measure RTO</td><td>Disaster recovery</td><td>SAP</td></tr>
+              <tr><td>9</td><td>Cost review of labs 1 to 8 with Cost Explorer</td><td>Cost</td><td>SAP</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note"><b>Cost:</b> NAT gateways, RDS and load balancers bill by the hour. Tear down the same day; the billing alarm from lab 0 is the safety net.</p>
+        <p>Related on this site: <a href="../../Cloud/docs/aws.html">AWS</a>, <a href="../../Cloud/docs/terraform.html">Terraform</a>, <a href="../../Cloud/docs/docker.html">Docker</a>, <a href="../../Cloud/docs/kubernetes.html">Kubernetes</a>.</p>
+      </section>
+
+      <section class="chapter" id="prep-togaf">
+        <h2>TOGAF: how to prepare</h2>
+        <p class="kind"><a href="#part-prep">Preparation</a></p>
+        <figure class="diagram">
+          <script type="text/x-mermaid">
+flowchart LR
+  P["Preliminary"] --> A["A Vision"] --> B["B Business"]
+  B --> C["C Data and<br/>Applications"] --> D["D Technology"]
+  D --> E["E Options"] --> F["F Migration"]
+  F --> G["G Governance"] --> H["H Change"]
+  R["Requirements"] -.- A
+  R -.- D
+  R -.- G
+          </script>
+          <figcaption>The ADM cycle: the core of both TOGAF exams.</figcaption>
+        </figure>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Step</th><th>What</th></tr></thead>
+            <tbody>
+              <tr><td>Read</td><td>The TOGAF Standard from <a href="https://www.opengroup.org/togaf">The Open Group</a> (free to read after sign-up)</td></tr>
+              <tr><td>Study</td><td>The Open Group's official study guides for Foundation and Practitioner</td></tr>
+              <tr><td>Course</td><td>An accredited training provider (listed by The Open Group), or a self-paced Udemy course</td></tr>
+              <tr><td>Practice</td><td>Foundation: multiple-choice mocks. Practitioner: scenario questions, open book</td></tr>
+              <tr><td>Apply</td><td>Map one real system at work through phases A to F on one page each</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="chapter" id="prep-arch">
+        <h2>Practising the architect role</h2>
+        <p class="kind"><a href="#part-prep">Preparation</a></p>
+        <p>Certificates test knowledge. The role is practised at work, one decision at a time.</p>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Practice</th><th>How</th></tr></thead>
+            <tbody>
+              <tr><td>Write ADRs</td><td>One per real decision: context, options, decision, consequences</td></tr>
+              <tr><td>Architecture review</td><td>Run a Well-Architected review of one current system; list the top 5 risks</td></tr>
+              <tr><td>Roadmap</td><td>Current state, target state, the steps between, for one product</td></tr>
+              <tr><td>Standards</td><td>Draft one team standard (API style, logging, service template) and get it adopted</td></tr>
+              <tr><td>Explain up</td><td>Present one trade-off to non-engineers: outcome, cost, risk, date</td></tr>
+              <tr><td>Design katas</td><td>One system design problem a week, timed, 45 minutes</td></tr>
+              <tr><td>Read</td><td><i>Fundamentals of Software Architecture</i> (Richards, Ford), <i>The Software Architect Elevator</i> (Hohpe), <i>Designing Data-Intensive Applications</i> (Kleppmann)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Related on this site: <a href="../../Engineering/docs/design-docs.html">Design Docs</a>, <a href="../../SystemDesign/docs/sd-interview-playbook.html">Interview Playbook</a>.</p>
+      </section>
+
+      <section class="chapter" id="prep-week">
+        <h2>A weekly routine</h2>
+        <p class="kind"><a href="#part-prep">Preparation</a></p>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Day</th><th>Time</th><th>Do</th></tr></thead>
+            <tbody>
+              <tr><td>Mon, Wed</td><td>1 hour</td><td>Course videos for one exam domain</td></tr>
+              <tr><td>Tue, Thu</td><td>1 hour</td><td>Lab for the same domain</td></tr>
+              <tr><td>Fri</td><td>30 minutes</td><td>One ADR or design write-up from work</td></tr>
+              <tr><td>Sat</td><td>2 hours</td><td>Practice exam set; review every wrong answer</td></tr>
+              <tr><td>Sun</td><td>45 minutes</td><td>Design kata, or one chapter of a book</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note"><b>About 7 hours a week.</b> At that pace: SAA in about 2 months, SAP about 4 months after.</p>
+      </section>
+
+      <section class="chapter part" id="part-evidence">
+        <h2>Evidence</h2>
+        <p class="kind">Part 4 of 4 &middot; what actually gets the role</p>
+        <ul>
+          <li><a href="#portfolio">The portfolio</a></li>
+          <li><a href="#checklist">Checklist</a></li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="portfolio">
+        <h2>The portfolio</h2>
+        <p class="kind"><a href="#part-evidence">Evidence</a></p>
+        <figure class="diagram">
+          <script type="text/x-mermaid">
+flowchart LR
+  C["Certificates"] --> O["Open the door"]
+  E["Evidence"] --> H["Get the role"]
+  E --- E1["Decisions led<br/>and outcomes"]
+  E --- E2["Design docs<br/>and ADRs"]
+  E --- E3["Public writing"]
+          </script>
+          <figcaption>Certificates open the door; evidence gets the role.</figcaption>
+        </figure>
+        <p>Combined message: practice head plus TOGAF plus AWS Professional reads as "leads people and sets technical direction".</p>
+      </section>
+
+      <section class="chapter" id="checklist">
+        <h2>Checklist</h2>
+        <p class="kind"><a href="#part-evidence">Evidence</a></p>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Item</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>AWS Solutions Architect Associate</td><td>To do</td></tr>
+              <tr><td>AWS Solutions Architect Professional</td><td>To do</td></tr>
+              <tr><td>TOGAF Foundation</td><td>To do</td></tr>
+              <tr><td>TOGAF Practitioner</td><td>To do</td></tr>
+              <tr><td>5 architecture decisions written up with outcome (cost, scale, reliability)</td><td>To do</td></tr>
+              <tr><td>ADRs kept for current work</td><td>To do</td></tr>
+              <tr><td>System design tutorials on this site</td><td>Done</td></tr>
+              <tr><td>Title with architecture mandate (Enterprise or Chief Architect)</td><td>To do</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script src="../../assets/tutorial.js?v=22"></script>
+</body>
+</html>
