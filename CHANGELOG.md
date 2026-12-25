@@ -11,6 +11,12 @@ the pages they mention now live under [Archive](https://hygull.github.io/archive
 - **Databases and Data Stores is complete** with four more tutorials, each run against a real server in a
   throwaway container: Elasticsearch and OpenSearch, Cassandra, Neo4j and Kafka. The group now has 11 pages.
 
+### Changed
+
+- **Roadmap trimmed to the site's focus.** The "To do" cards for Java, C#, Rust, PHP, Kotlin, R, Maven and Gradle,
+  Cargo and Go modules, and Conda are gone; the site concentrates on full stack, Python and Go. Every group on
+  the home page now lists only written tutorials.
+
 ## 24 December 2026
 
 ### Added
