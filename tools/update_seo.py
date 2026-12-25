@@ -35,7 +35,7 @@ SAME_AS = [
 ]
 HOME_TITLE = "Rishikesh Agrawani (hygull) | Python and System Design Tutorials"
 CAREER_START = datetime.date(2016, 6, 9)   # "N+ years of experience" is counted from this day
-HOME_DESC = ("Rishikesh Agrawani (hygull), backend engineer with {years}+ years of experience. Free tutorials with "
+HOME_DESC = ("Rishikesh Agrawani (hygull), practice head with {years}+ years of experience in full stack and backend engineering. Free tutorials with "
              "runnable code: system design interviews, Python, Go, React, Next.js and Bash.")
 ARCHIVE_DESC = ("Older work by Rishikesh Agrawani: the Pythofrank Python tutorial site from 2017, JavaScript demos, "
                 "an image gallery, lyrics and experiments.")
@@ -127,8 +127,8 @@ def block(path, source):
     graph = []
     if kind == "home":
         graph.append({"@type": "Person", "@id": SITE + "#me", "name": AUTHOR, "alternateName": "hygull", "url": SITE,
-                      "image": IMAGE, "jobTitle": "Backend Engineer",
-                      "knowsAbout": ["Python", "System design", "Backend development", "Distributed systems"],
+                      "image": IMAGE, "jobTitle": "Practice Head",
+                      "knowsAbout": ["Python", "Go", "Full stack development", "System design", "Distributed systems", "Engineering leadership"],
                       "sameAs": SAME_AS})
         graph.append({"@type": "WebSite", "@id": SITE + "#site", "name": SITE_NAME, "url": SITE,
                       "description": desc, "inLanguage": "en", "author": {"@id": SITE + "#me"}})

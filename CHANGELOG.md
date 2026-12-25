@@ -16,6 +16,8 @@ the pages they mention now live under [Archive](https://hygull.github.io/archive
 - **Roadmap trimmed to the site's focus.** The "To do" cards for Java, C#, Rust, PHP, Kotlin, R, Maven and Gradle,
   Cargo and Go modules, and Conda are gone; the site concentrates on full stack, Python and Go. Every group on
   the home page now lists only written tutorials.
+- **Profile updated.** The home page introduction now reads practice head, with the path there: full stack
+  engineer, then staff and principal software engineer.
 
 ## 24 December 2026
 
