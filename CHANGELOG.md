@@ -4,6 +4,13 @@ What changed on [hygull.github.io](https://hygull.github.io/), newest first, fro
 2017. Entries from November 2026 on are per day; the earlier years are summarised from the commit history, and
 the pages they mention now live under [Archive](https://hygull.github.io/archive.html).
 
+## 25 December 2026
+
+### Added
+
+- **Databases and Data Stores is complete** with four more tutorials, each run against a real server in a
+  throwaway container: Elasticsearch and OpenSearch, Cassandra, Neo4j and Kafka. The group now has 11 pages.
+
 ## 24 December 2026
 
 ### Added
