@@ -55,6 +55,10 @@ PAGE_META = {
         "Claude Code Quick Slides",
         "Claude and Claude Code as short slides with animated pictures: prompts, CLAUDE.md, commands, skills, "
         "agents, hooks, plugins, tokens and limits, with a version for each role on a team."),
+    "learnings/English/docs/english-parts-of-speech-slides.html": (
+        "Parts of Speech with Hindi",
+        "The eight English parts of speech explained in Hindi as slides: noun, pronoun, verb, adjective, adverb, "
+        "preposition, conjunction and interjection, with kinds, examples, common mistakes and practice."),
     "learnings/English/docs/english-tenses-slides.html": (
         "English Tenses with Hindi",
         "All 12 English tenses explained in Hindi as slides: affirmative, negative, interrogative and "

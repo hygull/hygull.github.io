@@ -11,6 +11,8 @@ the pages they mention now live under [Archive](https://hygull.github.io/archive
 - **English with Hindi**, a new group on the home page. First deck: English Tenses with Hindi, 21 slides with
   all 12 tenses in their four forms (affirmative, negative, interrogative, interrogative negative), Hindi
   clues for spotting each tense, common mistakes and a short practice.
+- **Parts of Speech with Hindi**, the second English deck: the eight parts with their Hindi names, their kinds,
+  one sentence with every part labelled, words that change part, common mistakes and a practice.
 
 ## 25 December 2026
 
