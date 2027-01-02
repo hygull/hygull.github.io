@@ -4,6 +4,14 @@ What changed on [hygull.github.io](https://hygull.github.io/), newest first, fro
 2017. Entries from November 2026 on are per day; the earlier years are summarised from the commit history, and
 the pages they mention now live under [Archive](https://hygull.github.io/archive.html).
 
+## 2 January 2027
+
+### Added
+
+- **English with Hindi**, a new group on the home page. First deck: English Tenses with Hindi, 21 slides with
+  all 12 tenses in their four forms (affirmative, negative, interrogative, interrogative negative), Hindi
+  clues for spotting each tense, common mistakes and a short practice.
+
 ## 25 December 2026
 
 ### Added
